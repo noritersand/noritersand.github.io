@@ -33,7 +33,7 @@ Windows OS의 패키지 관리용 공식 CLI 툴. 리눅스의 `apt`, macOS의 `
 
 ## 명령어
 
-```bash
+```powershell
 # 기본 도움말 보기
 winget
 
@@ -102,11 +102,24 @@ winget upgrade --all --source winget
 WinGet은 Chocolatey와 다르게 공식 웹 카탈로그가 없다. <https://winget.run/>이 있는데, 공식이 아니라 서드파티라서 정확도가 좀...
 
 
+## Winget 자체 버전 업그레이드
+
+```powershell
+# winget 버전 확인
+winget --version
+
+# 버전 업그레이드
+winget upgrade --id Microsoft.AppInstaller
+```
+
+업그레이드 중 Winget이 자기 자신을 교체하는 과정에서 실패하는 경우가 가끔 있다. 그럴 땐 Microsoft Store에서 '앱 설치 관리자'를 업데이트하거나 `Install-Module Microsoft.WinGet.Client -Force && Repair-WinGetPackageManager -Latest`를 실행하면 됨.
+
+
 ## WinGet 패키지 등록
 
 우선 WingetCreate를 설치한다:
 
-```bash
+```powershell
 winget install -e --id Microsoft.WingetCreate
 ```
 
