@@ -51,6 +51,8 @@ irm https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/CLA
 curl -fsSL https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/CLAUDE.md >> ~/.claude/CLAUDE.md
 ```
 
+그리고 `CLAUDE.md` 열어서 기존 지침과 꼬이지 않게 정리하면 됨. 제목은 `## Karpathy Guidelines` 정도가 적당함.
+
 ### 설치 방법: 기타 에이전트
 
 Cursor는 저장소의 규칙 파일 `.cursor/rules/karpathy-guidelines.mdc`를 프로젝트의 `.cursor/rules/`에 복사하거나, `skills/karpathy-guidelines/SKILL.md`를 `~/.cursor/skills/`에 넣어 개인 스킬로 쓴다. 
@@ -121,7 +123,7 @@ curl -sfL https://raw.githubusercontent.com/alexgreensh/attention-span/main/outp
 
 [Superpowers](https://github.com/obra/superpowers)는 코딩 에이전트용 스킬 모음이자 개발 방법론이다. 바로 코드부터 짜지 않고 브레인스토밍, 설계 승인, 구현 계획, 서브에이전트 기반 구현, TDD, 코드 리뷰, 브랜치 마무리 순서로 진행하게 한다. 
 
-스킬의 사이즈가 조금 큰 편이라서, 부담스러우면 아래의 Verification Before Completion만 설치하는 것도 좋음.
+🚨 스킬의 사이즈가 조금 큰 편이라서, 부담스러우면 아래의 Verification Before Completion만 설치하는 것도 좋음.
 
 ### 설치 방법: Claude Code
 
@@ -181,72 +183,9 @@ npx skills add obra/superpowers --skill verification-before-completion --agent c
 
 ## Anti Slop
 
-ℹ️ JS/TS 프로젝트에서만 쓰는 규칙 모음.
+프로젝트별로 설정하는 거라서 아래 글로 이동함:
 
-[Anti Slop](https://github.com/dmmulroy/anti-slop)은 AI가 흔히 만드는 근거 없는 JavaScript/TypeScript 패턴을 막는 Oxlint 규칙 모음이다. Python은 이를 옮긴 [anti-slop-py](https://github.com/infoslack/anti-slop-py)를 쓴다.
-
-### 설치 방법: Claude Code
-
-적용할 프로젝트에서 설치용 에이전트 스킬을 프로젝트에 받은 뒤, Claude에게 anti-slop을 설치해 달라고 요청한다. 스킬이 규칙 소스를 프로젝트에 복사하고 Oxlint 의존성과 lint 설정까지 맞춰 준다.
-
-```bash
-# 프로젝트 루트의 셸: Anti Slop 설치 절차가 담긴 스킬을 설치(lint 규칙은 아직 설치되지 않음)
-npx skills add dmmulroy/anti-slop --skill install-anti-slop --agent claude-code
-```
-
-```bash
-# 같은 프로젝트의 Claude Code 세션: 스킬을 실행해 lint 규칙 설치
-/install-anti-slop
-```
-
-이렇게 `-g` 없이 설치하면 스킬이 프로젝트의 `.claude/skills/`에 복사되고, 설치 기록은 `skills-lock.json`에 남는다. `.agents/skills/`에 넣고 링크하는 방식은 설치 대상 에이전트가 여럿일 때만 쓴다. 모든 프로젝트에서 쓰려면 `-g`를 붙여 사용자 스코프(`~/.claude/skills/`)에 설치한다.
-
-ℹ️ `install-anti-slop` 스킬은 나중에 업데이트할 때도 쓰이기 때문에 그냥 두는 게 낫다.
-
-### 설치 방법: 기타 에이전트
-
-설치용 스킬을 내려받는 것까지는 Claude Code와 같고 `--agent` 값만 바꾼다. 그 뒤 에이전트에게 anti-slop을 설치해 달라고 요청한다. 아래는 Codex에 설치하는 예다.
-
-```bash
-# 프로젝트 루트의 셸
-npx skills add dmmulroy/anti-slop --skill install-anti-slop --agent codex
-```
-
-⚠️ `--agent`를 빼면 이 컴퓨터에서 감지된 에이전트 수에 따라 설치 대상이 달라지므로 반드시 지정할 것.
-
-스킬 없이 직접 설치하려면 anti-slop 저장소의 `src/`를 적용할 프로젝트의 `tools/oxlint/anti-slop/` 같은 위치에 복사하고, `oxlint`와 `@oxlint/plugins`를 같은 버전으로 개발 의존성에 추가한다. 복사한 소스가 `@oxlint/plugins`를 불러오므로 이 의존성이 없으면 lint가 실행되지 않는다. 그다음 `oxlint.config.ts`(또는 `.oxlintrc.json`)의 `jsPlugins`와 `rules`에 등록하고, 복사한 경로를 `ignorePatterns`에 넣는다.
+[이 블로그 내부 링크 \| AI 에이전트 초기 설정 모음 (프로젝트 스코프)](/automaton/automaton-ai-에이전트-초기-설정-모음-프로젝트-스코프-ai-agents-project-scope-initial-setup/)
 
 
-## anti-slop-py
-
-ℹ️ Python 프로젝트에서만 쓰는 규칙 모음.
-
-[anti-slop-py](https://github.com/infoslack/anti-slop-py)는 Anti Slop을 Python으로 옮긴 lint 규칙 모음이다. Ruff에는 아직 사용자 정의 규칙 API가 없어서 Ruff 설정, mypy strict 옵션, Flake8 플러그인 세 도구에 규칙을 나눠 담았다. Pydantic, FastAPI용 규칙 그룹은 선택해서 켠다.
-
-### 설치 방법: Claude Code
-
-적용할 프로젝트에서 플러그인을 프로젝트 스코프로 설치한 뒤, 플러그인에 든 설치 스킬을 실행한다. 스킬은 기본으로 `anti-slop-py`를 개발 의존성으로 설치하고(`uv add --dev anti-slop-py`), `.flake8`에 규칙을 등록하고, Ruff, mypy 설정을 기존 설정에 합친다. Flake8 플러그인을 `tools/flake8/anti_slop/`에 복사하는 방식은 명시적으로 요청할 때만 쓰고, 검사만 해 달라고 하면 프로젝트를 바꾸지 않고 결과만 보고한다. `pydantic`이나 `fastapi`가 직접 의존성이면 해당 규칙 그룹도 켠다.
-
-```bash
-# 프로젝트 루트의 셸: 마켓플레이스 등록과 플러그인 설치
-claude plugin marketplace add --scope project infoslack/anti-slop-py
-claude plugin install --scope project anti-slop-py@anti-slop-py
-```
-
-```bash
-# 같은 프로젝트의 Claude Code 세션: 스킬을 실행해 lint 규칙 설치
-/anti-slop-py:install-anti-slop-py
-```
-
-### 설치 방법: 기타 에이전트
-
-Anti Slop과 같이 적용할 프로젝트에서 `npx skills`로 설치용 스킬을 받은 뒤, 에이전트에게 설치를 요청한다. 아래는 Codex에 설치하는 예다.
-
-```bash
-npx skills add infoslack/anti-slop-py --skill install-anti-slop-py --agent codex
-```
-
-에이전트 없이 쓰는 방법도 있다.
-
-- 설치 없이 검사만: `uvx --with anti-slop-py flake8 --enable-extensions=ASD,ASF src tests`. 프로젝트에 파일을 하나도 추가하지 않는다.
-- 패키지로 설치: `uv add --dev anti-slop-py`(또는 `pip install anti-slop-py`). Flake8에 규칙이 자동 등록되고, Ruff, mypy 설정은 프로젝트의 `configs/`를 참고해 직접 합친다.
+끗.

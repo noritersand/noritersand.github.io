@@ -49,15 +49,18 @@ NVM은 여러 버전의 Node.js를 설치하고 선택할 수 있게 하는 툴�
 
 ```bash
 # PowerShell에서
-winget install -e --id CoreyButler.NVMforWindows
+winget install -e --id AuthorSoftware.NVMWindows
 ```
 
 ```bash
-# 최신버전으로 node 설치
-nvm install node
+# 최신 LTS버전으로 node 설치
+nvm install lts
 
 # 특정 버전으로 node 설치
 nvm install 10.15.1
+
+# 릴리즈 버전 조회하기
+nvm list releases
 
 # 설치된 node 버전 목록과 상태를 표시
 nvm ls

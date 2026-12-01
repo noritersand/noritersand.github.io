@@ -337,20 +337,23 @@ npm update --save
 ### 참고: nvm 명령어
 
 ```bash
-# LTS 버전으로 node 설치
-nvm install --lts
-
-# 최신버전으로 node 설치
-nvm install node
+# 최신 LTS버전으로 node 설치
+nvm install lts
 
 # 특정 버전으로 node 설치
 nvm install 10.15.1
+
+# 릴리즈 버전 조회하기
+nvm list releases
 
 # 설치된 node 버전 목록과 상태를 표시
 nvm ls
 
 # node 10.15.1 버전 활성화
 nvm use 10.15.1
+
+# node 버전 확인
+node --version
 ```
 
 ### 패키지 삭제
