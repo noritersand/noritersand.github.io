@@ -285,6 +285,9 @@ npm install PACKAGE_NAME@1.2.3
 
 # 지정한 태그와 일치하는 버전으로 설치
 npm install PACKAGE_NAME@tag
+
+# 기존 node_modules를 지우고 lock 파일 그대로 설치
+npm ci
 ```
 
 ### 설치된 패키지 조회

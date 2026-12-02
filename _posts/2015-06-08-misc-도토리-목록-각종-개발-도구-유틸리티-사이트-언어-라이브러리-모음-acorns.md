@@ -103,15 +103,12 @@ tags:
 - [REGEXPER](https://regexper.com/): 정규식을 (나름)이쁘게 설명해줌. 요딴식으로 `https://regexper.com/#^M[^iI]*%3F[iI][^iI]*%3F%24` URL에 정규식을 때려넣는게 특징
 - [grex-js](https://pemistahl.github.io/grex-js/): 테스트 케이스를 작성하면 정규식을 만들어줌
 
-### 의존성 관리(라이브러리 설치/조회/삭제)
+### 의존성 관리(라이브러리 설치/조회/삭제), SDK Manager
 
 - [Chocolatey](https://chocolatey.org/): Windows OS용 패키지 관리 도구. NuGet 기반으로 만들어졌다 한다. 비슷한 것으로 MS 공식 도구인 [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/)이 있다.
 - ⭐[Scoop](https://scoop.sh/): Chocolatey보다 규모와 사용자는 적다. JDK의 버전 관리용으로 쓰고 있음(nvm과 비슷한 용도).
 - ⭐[uv](https://docs.astral.sh/uv/): `pip`, `virtualenv`, `pip-tools`를 기능을 하나로 통합한 패키지 및 가상 환경 관리 도구. Rust 기반이고 실행속도가 매우 빠르다.
-
-### SDK Manager
-
-- [Node Version Manager](https://docs.nvm-windows.com/install/installers): Node.js의 설치/버전 관리 도구. 여러 버전의 Node.js를 설치하고 지금 사용하려는 버전으로 손쉽게 전환할 수 있게 해준다. 통칭 nvm
+- [NVM(Node Version Manager)](https://docs.nvm-windows.com/install/installers): Node.js의 설치/버전 관리 도구. 여러 버전의 Node.js를 설치하고 지금 사용하려는 버전으로 손쉽게 전환할 수 있게 해준다. 통칭 nvm
 - [SDKMAN](https://sdkman.io/): nvm처럼 여러 버전의 SDK를 설치하고 특정 버전으로 전환하는 기능을 제공하는 SDK 관리 도구다. 지원하는 SDK로 Java, Scala, Groovy, Kotlin, Ceylon, Gradle, Maven 등이 있다. 단점으로, SDKMAN을 실행하려면 bash 환경이 필요하기 때문에 WSL이 아니면 **Windows에서는 쓸 수 없음**.
 
 ### JSON

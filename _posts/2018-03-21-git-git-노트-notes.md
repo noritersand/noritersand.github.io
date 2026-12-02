@@ -79,6 +79,19 @@ git config --global credential.helper manager
 credential.helper=/usr/local/bin/git-credential-manager
 ```
 
+#### ⭐ 자격증명 저장하기
+
+Windows용 Git 자격 증명 관리자를 쓸 수 있는 환경이 아닐 때, SSH 리모트 저장소가 아닌 이상 매번 아이디/비밀번호를 입력해야 한다.
+
+귀찮으면 그냥 Helper의 값을 `store`로 설정하면 되는데, 이러면 자격증명이 필요할 때 저장한 값을 재사용한다. 다만 이 방식은 토큰을 평문으로 저장하기 때문에 토큰의 유효기간을 짧게 설정하는 등의 주의가 필요하다.
+
+```bash
+git config --global credential.helper store
+
+# 메모리에 8시간만 비밀번호 저장하기(매일 새 토큰을 발급하는 방식)
+git config --global credential.helper 'cache --timeout=28800'
+```
+
 ### Host Provider
 
 GCM(Git Credential Manager)의 하위 개념. 
