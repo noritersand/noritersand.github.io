@@ -35,7 +35,7 @@ tags:
 - ⭐[DevDocs](https://devdocs.io/): 개발자용 API 문서 모음 사이트.
 - [WikiDocs](https://wikidocs.net): 온라인 책 제작 공유, 프로그래밍 언어별 튜토리얼이 있음.
 - [The Concise TypeScript Book](https://gibbok.github.io/typescript-book/): TypeScript의 모든 것을 정리한 문서.
-- [ECMA International: ecma-262](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/): 비영리 국제 표준화 기구인 ECMA Internation의 사이트. 이 문서에서는 ECMAScript의 버전별 명세와 현재 유효한 표준을 볼 수 있다.
+- [ECMA International: ecma-262](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/): 비영리 국제 표준화 기구인 ECMA International의 사이트. 이 문서에서는 ECMAScript의 버전별 명세와 현재 유효한 표준을 볼 수 있다.
 - [You might not need jQuery](https://youmightnotneedjquery.com/): jQuery API 대신 쓸 수 있는 JavaScript + CSS 코드를 알려주는 사이트. 예를 들어 `$(el).show()`를 찾으면, `el.style.display = ''`를 알려주는 식이다.
 - [standard-readme](https://github.com/RichardLitt/standard-readme/blob/main/spec.md#specification): README 작성 표준
 - 🧪[컨퍼런스 비디오](https://conference-view.vercel.app/): 개발 컨퍼런스 발표 영상 모음.
@@ -44,19 +44,19 @@ tags:
 
 - ⭐[Can I use](https://caniuse.com/): 웹 API, HTML, CSS 등을 어떤 브라우저에서 지원하는지를 알려주는 사이트.
 - [0.30000000000000004.com](https://0.30000000000000004.com/): 부동소수점에 대해 설명하는 문서
-- [link anatomy](http://bl.ocks.org/abernier/3070589): `location` 해부학(?)
+- [link anatomy](https://gist.github.com/abernier/3070589): `location` 해부학(?).
 - [JS Is Weird](https://jsisweird.com/): JavaScript의 혼돈의 카오스 같은 여러 현상들을 퀴즈 형식으로 설명하는 사이트
 - [VanillaJS](http://vanilla-js.com/): JavaScript를 '세상에서 가장 빠르고 가벼운 프레임워크'라고 홍보하는 패러디 사이트. 다운로드 버튼을 누르면 사실상 빈 파일(0바이트)이 받아지고, 벤치마크 페이지에서 jQuery 등 다른 라이브러리와 속도를 비교하며 항상 가장 빠른 걸로 나온다. 개발자식 유우머에 속아서 10년 동안 진짜 프레임워크인 줄 알았던 건 비밀... 😏
 
 ### HTTP 표준
 
-- [rfc9110 \| HTTP Semantics)](https://www.rfc-editor.org/rfc/rfc9110.html)
+- [rfc9110 \| HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html)
 - [rfc6648 \| Deprecating the "X-" Prefix and Similar Constructs in Application Protocols](https://datatracker.ietf.org/doc/html/rfc6648)
 - [The W3C Markup Validation Service](https://validator.w3.org/): W3C에서 운영하는 걸로 보이는 마크업 검사기. 소스 입력 방법으로 URL, 파일, 직접 입력 세 가지를 제공한다. 그런데 이 검사기는 순수 HTML을 대상으로 작성된 검사기라서 React 같은 프론트엔드용 프레임워크 소스를 검사하면 죄 틀렸다고 나온다. 자매품으로 [CSS Validator](https://jigsaw.w3.org/css-validator/)도 있다.
 
 ### 보안
 
-- [MITRE \| CVE](https://cve.mitre.org): 공통 취약점 아카이빙 사이트
+- [CVE.org](https://www.cve.org): 공통 취약점 아카이빙 사이트.
 - [CVE.report](https://cve.report)
 - [DevHub Advisory](https://devhub.checkmarx.com/advisories/): mitre 보다 읽기 좋은 형식으로 설명해주는 사이트인데, 이런 식으로  <https://devhub.checkmarx.com/cve-details/CVE-2016-1000027> 맨 뒤 path만 바꿔서 조회하면 편하다.
 
@@ -72,7 +72,7 @@ tags:
 
 - [Bazel](https://bazel.build/): 멀티 언어 빌드 도구. Maven, Gradle, Webpack 등과 달리 다양한 언어(Java, C++, Python 등)를 하나의 시스템에서 통합 빌드할 수 있다는 점이 특징이다.
 - [JRebel](https://www.jrebel.com/products/jrebel): Java 애플리케이션을 재시작하지 않고 클래스 변경 사항을 실행 중인 JVM에 즉시 반영해 개발 생산성을 높여주는 HotSwap 도구. 애플리케이션 서버를 재기동하는 시간을 줄여 코드 수정과 테스트를 빠르게 반복할 수 있다. 💰 유료다. Java IDE의 제한적인 HotSwap보다 더 다양한 변경 사항을 실행 중인 애플리케이션에 반영할 수 있고, XML 등의 설정 파일 변경도 즉시 적용할 수 있어 편리하지만 돈을 주고 쓸 정도인지는... 🤔
-- ✨[REA](https://rea.tools/): 코딩 에이전트를 위한 리버스 엔지니어링 도구. 소스 코드가 없는 실행 파일, JavaScript/Electron 앱, Android APK, 웹사이트 등을 분석해 내부 동작과 코드 흐름을 파악할 수 있도록 돕는다. MCP를 통해 Codex, Claude Code 등의 코딩 에이전트와 연동하거나, 분석 결과를 바탕으로 기능을 설명하거나 재구현하는 데 활용할 수 있다. 독립적인 CLI도 지원해 터미널에서 직접 분석하거나 스크립트로 자동화하는 것도 가능하다.
+- ✨[REA](https://rea.tools/): 코딩 에이전트를 위한 리버스 엔지니어링 도구. 소스 코드가 없는 실행 파일, JavaScript/Electron 앱, Android APK, 웹사이트 등을 분석해준다. MCP를 통해 Codex, Claude Code 등의 코딩 에이전트와 연동하거나, 분석 결과를 바탕으로 기능을 설명하거나 재구현하는 데 활용할 수 있다. 독립적인 CLI도 지원해 터미널에서 직접 분석하거나 스크립트로 자동화하는 것도 가능하다.
 
 ### 코드 에디터, IDE
 
@@ -80,16 +80,16 @@ tags:
 - [Notepad++](https://notepad-plus-plus.org): 좀 오래됐지만 가볍게 쓰기 좋음. 서브라임으로 열었을 때 앱이 멈춰버릴 정도로 큰 파일도 노트패드++ 에선 잘 열린다.
 - ⭐[Visual Studio Code](https://code.visualstudio.com)
 - [Obsidian](https://obsidian.md/): 신개념 텍스트 에디터. 마크다운과 다이어그램을 기본으로 지원하고, 노트끼리 링크로 연결할 수 있다. 작성된 노트 기반으로 자동 생성되는 마인드맵 기능이 있다. 💰 작성한 파일의 클라우드 동기화 기능(Obsidian Sync)은 유료다. 커뮤니티가 활발하긴한데 잔버그가 많다.
-- [Zed](http://zedapp.org): 고성능, 경량, 실시간 협업 기능이 특징인 텍스트 에디터.
+- [Zed](https://zed.dev/): 고성능, 경량, 실시간 협업 기능이 특징인 텍스트 에디터.
 - ⭐[IntelliJ](http://www.jetbrains.com/idea/download/index.html): Java 한정 최강. 단점은 💰 유료
-- ⭐[WebStorm](http://www.jetbrains.com/webstorm/download/index.html): JS/TS 웹 개발에 최적화된 IDE. 원래는 유료였다가 2025년에 무료로 풀림
+- ⭐[WebStorm](http://www.jetbrains.com/webstorm/download/index.html): JS/TS 웹 개발에 최적화된 IDE. 원래는 유료였다가 2024년 10월부터 비상업적 용도에 한해 무료로 풀림. 상업적 용도는 💰 유료
 
 ### 온라인 코드 에디터, 스니펫
 
 - [CodePen](https://codepen.io): 온라인 코드 편집기. 웹으로 코드를 작성하고 테스트하거나 남들과 공유할 수 있는 서비스.
 - [JSFiddle](https://jsfiddle.net): 온라인 코드 편집기
 - [CodeSandbox](https://codesandbox.io): 온라인 코드 편집기. 웹으로 직접 작성 말고도 [CLI 업로드](https://www.npmjs.com/package/codesandbox)를 지원한다.
-- [StackBlitz](https://stackblitz.com): 온라인 코드 편집기. 프로트엔드에 특화되어 있다. GitHub 저장소와 연동할 수 있고, Node.js 같은 런타임 환경을 제공한다. public 프로젝트에 한해 무료로 사용 가능.
+- [StackBlitz](https://stackblitz.com): 온라인 코드 편집기. 프론트엔드에 특화되어 있다. GitHub 저장소와 연동할 수 있고, Node.js 같은 런타임 환경을 제공한다. public 프로젝트에 한해 무료로 사용 가능.
 - [GitHub Gist](https://gist.github.com/): 코드 스니펫 공유용 앱. 사용하려면 GitHub 아이디 필요
 - [Pastebin](https://pastebin.com/): 코드 스니펫 공유용 앱
 - [Hastebin | Toptal](https://www.toptal.com/developers/hastebin): 코드 스니펫 공유용 앱
@@ -116,7 +116,6 @@ tags:
 - ⭐[jq](https://jqlang.org/): CLI용 JSON 프로세서. `sed`나 `awk`로 텍스트를 편집하는 것처럼, `jq`로 JSON을 잘라내고 걸러내고 변환할 수 있다. 자체 질의 언어로 중첩된 구조를 탐색하거나 재구성하는 프로그램을 짧게 작성할 수 있고, API 응답을 파이프로 넘겨받아 가공하는 용도로 쓰기 좋다. 런타임 의존성 없는 C 바이너리라 Linux/macOS/Windows 모두 동일하게 쓸 수 있다. 온라인 플레이그라운드(<https://play.jqlang.org>)도 제공한다.
 - ✨[JSON Placeholder](https://jsonplaceholder.typicode.com/): JSON 응답을 받아야하는데 백엔드를 만들기 귀찮으면 쓰는 Free Fake JSON API 서버
 - [jsoneditoronline.org](https://www.jsoneditoronline.org): JSON 편집 및 뷰어
-- [jsonviewer.codeplex.com](https://jsonviewer.codeplex.com): JSON 뷰어
 
 ### YAML
 
@@ -137,12 +136,12 @@ tags:
 - [Preact](https://preactjs.com/): React 경량 대체 라이브러리로 번들 크기가 훨씬 작다. React와 거의 같은 API를 제공하고 JSX 문법을 그대로 쓸 수 있다.
 - [React Native](https://reactnative.dev/): React 기반의 크로스 플랫폼 개발 프레임워크. JavaScript 코드 하나로 안드로이드와 iOS에서 작동하는 앱을 빌드할 수 있다.
 - [Svelte](https://svelte.dev/): 프론트엔드 프레임워크. 가볍고 단순한 게 특징. 일반적인 프레임워크와 다르게 런타임 대신 컴파일러로 작동한다. 이 말은 빌드 후에 별도로 불러오는 라이브러리가 없어 성능과 로딩 속도에서 이점이 있다는 뜻이다.
-- [Flutter](https://flutter.dev/): Google이 만든 UI 툴킷(SDK) 겸 크로스 플랫폼 개발 프레임워크. 지원되는 플랫폼은 Windows, macOS, 웹이다. 사용언어는 Dart
+- [Flutter](https://flutter.dev/): Google이 만든 UI 툴킷(SDK) 겸 크로스 플랫폼 개발 프레임워크. 지원되는 플랫폼은 Android, iOS, 웹, Windows, macOS, Linux다. 사용언어는 Dart
 - [Vite](https://vitejs.dev/): 모던 프론트엔드 프로젝트를 위한 빌드 도구. React, Vue, Svelte와 vanilla JavaScript를 모두 지원한다. 빠른 콜드 스타트, 핫 모듈 교체, 빌드 최적화, 플러그인 시스템 등이 특징이다.
 - [Gatsby](https://www.gatsbyjs.com/): React 기반의 정적 사이트 생성(SSG, Static Site Generation) 프레임워크. 오픈 소스다.
 - ⭐[Next.js](https://nextjs.org/): React 기반 풀스택 프레임워크. SSR, SSG, CSR을 모두 지원한다. 주로 프론트엔드 개발에 사용된다.
-- [React Router](https://reactrouter.com/): React 애플리케이션에서 클라이언트 사이드 라우팅을 구현하기 위해 사용되는 라이브러리. 7.x 버전부터는 Remix 3와 통합된 프레임워크 모드를 지원한다.
-- ✨[Remix 3](https://remix.run/): Preact 기반 풀스택 웹 프레임워크. 경량, zero-dependency, bundler-free가 특징. 표준 웹 API를 활용해 만들어졌기 때문에 브라우저, Node.js, 서버리스 플랫폼, 클라우드 엣지 등의 다양한 환경에 동일한 코드베이스로 배포할 수 있다. 참고로 React 기반인 Remix 2는 [React Router 7의 프레임워크 모드로 통합](https://remix.run/blog/incremental-path-to-react-19)됐고, 그쪽 문서가 필요하면 [React Router 문서](https://reactrouter.com/start/framework/installation)를 보면 됨. ⚠️ 기본 번들러가 없으니 주의
+- [React Router](https://reactrouter.com/): React 애플리케이션에서 클라이언트 사이드 라우팅을 구현하기 위해 사용되는 라이브러리. 7.x 버전부터는 Remix 2와 통합된 프레임워크 모드를 지원한다.
+- ✨[Remix 3](https://remix.run/): Preact 포크 기반 풀스택 웹 프레임워크. 외부 의존성을 최소화하고, 별도 번들러 설정 없이 런타임이 에셋을 처리한다. Fetch API 기반이라 Node.js, Deno, Bun, 엣지 등에서 동일 코드로 작동한다. 참고로 React 기반인 Remix 2는 [React Router 7의 프레임워크 모드로 통합](https://remix.run/blog/incremental-path-to-react-19)됐고, Remix 2에서 Remix 3로의 마이그레이션 경로는 없다. React Router 문서는 [여기를 보자](https://reactrouter.com/start/framework/installation). ⚠️ 번들러를 직접 구성하는 방식이 아니므로 기존 Vite/webpack 기반 워크플로와 다르다
 - [Quasar Framework](https://quasar.dev/): Vue 전용인듯?
 - [Vuetify](https://vuetifyjs.com/en/): Vue용 컴포넌트 프레임워크
 - ✨[Ionic](https://ionicframework.com/)/[Capacitor](https://capacitorjs.com/): 하이브리드 앱 개발에 사용되는 도구 세트. Ionic은 화면과 디자인을 담당하는 UI 컴포넌트 라이브러리, Capacitor는 엔진 역할을 하는 네이티브 런타임 빌드/배포를 담당한다. 둘 다 [Ionic](https://ionic.io/)에서 만들었다. 웹 코드를 모바일 앱 패키징 형태로 감싸 배포하는 방식인데, 아주 간단하게 설명하면 웹뷰 만드는 도구다. 프로토타입이나 MVP 용도로 Ionic/Capacitor를 쓰고, 앱을 더 고도화하고 싶을 때 Flutter나 Kotlin Multiplatform(KMP)으로 넘어가는 방식이 자주 쓰인다고 함.
@@ -181,8 +180,8 @@ tags:
 
 ### JavaScript 라이브러리
 
-- [Moment.js](https://momentjs.com/): 날짜와 시간을 다루는 라이브러리. formatter가 필요하면 이걸 쓰자
-- ⭐[Day.js](https://day.js.org/): 날짜와 시간을 다루는 라이브러리. formatter 지원함. MUI의 Date picker에 적용된 라이브러리다.
+- [🚧Moment.js](https://momentjs.com/): 날짜와 시간을 다루는 라이브러리. 2020년부터 유지보수 모드라 새 프로젝트에는 권장되지 않는다. 대안으로 아래의 Day.js 등이 있다.
+- ⭐[Day.js](https://day.js.org/): 날짜와 시간을 다루는 라이브러리. formatter 지원함. MUI X Date Picker가 지원하는 날짜 어댑터 중 하나다(date-fns, Luxon, Moment.js 등도 지원).
 - [Lodash](https://lodash.com/): 모듈 시스템을 지원하는 유틸리티 라이브러리. 성능 향상을 위해 쓰인다. 대표적으로 [lodash.debounce](https://lodash.com/docs/4.17.15#debounce)가 있음.
 - [babel](https://babel.dev/): 일종의 컴파일러(?). 작성한 JavaScript 코드의 최신 문법과 기능을 구버전의 브라우저나 환경에서 실행될 수 있도록 변환해 준다.
 - ⭐[Immer](https://immerjs.github.io/immer/): 불변성을 유지하면서 객체를 쉽게 수정할 수 있게 해주는 라이브러리. React에서 상태값이 객체일 때 활용하기 좋다. 제공된 draft를 직접 변경하는 방식으로 사용하는데, 변경된 부분만 복제하도록 최적화되어 있기 때문에 객체 전체의 깊은 복제용으로는 적합하지 않다.
@@ -209,7 +208,7 @@ tags:
 - [Million](https://million.dev/): React를 빠르게 만들어준다고 함. (무려 70%)
 - [Redux](https://www.github.com/reduxjs/redux): 리덕스. 상태(reactive state) 관리 라이브러리. 모든 상태 변화가 중앙에서 관리되기 때문에 예측과 디버깅 등 유지보수에 도움이 된다고 한다. React에서는 복잡한 계층 구조를 가진 컴포넌트들 사이에서 state의 변화를 전달할 때 *props drilling*이라 불리는 번거로운 작업이 필요한데, Redux는 이러한 작업을 간소화할 수 있는 라이브러리다. 그런데 문법이 너무 복잡한 탓인지 인기가 점점 시들해진다고...
 - ⭐[zustand](https://zustand-demo.pmnd.rs/): 상태 관리 라이브러리. 리덕스와 마찬가지로 props drilling 문제를 방지하고 상태를 전역으로 관리할 수 있게 해준다. 리덕스보다 코드 작성이 간결하다.
-- 🚧[recoiljs](https://recoiljs.org/): 상태 관리 라이브러리... 인데 2023년부터 업데이트가 없는 걸로 보임
+- 🚧[recoiljs](https://recoiljs.org/): 상태 관리 라이브러리... 인데 2023년부터 업데이트가 없다가 2025년 1월에 GitHub 저장소가 archived 됐다.
 - [Legend-State](https://legendapp.com/open-source/state/): Fine-grained reactivity가 특징인 프록시 기반의 React 상태 관리 라이브러리. 상태의 특정 부분이 변경될 때 해당 부분을 사용하는 컴포넌트만 리렌더링해서 성능이 좋다. Fine-grained reactivity에 대해선 [이 글](https://yozm.wishket.com/magazine/detail/3294/?data=8YxZrHl21HwdZpRI0O8P3A00cy25KUkklgTYMHWWUWg%3D) 참고.
 - [Jotai](https://jotai.org/):  상태 관리 라이브러리
 - [React Hook Form](https://react-hook-form.com/): 입력 폼을 쉽게 다루게 해주는 라이브러리. 쓰기 좀 복잡하긴 한데 챗피티가 자꾸 좋다고 들이댐.
@@ -234,17 +233,17 @@ tags:
 - [AG Grid](https://www.ag-grid.com): 주변 사람이 추천한 💰 유료 그리드
 - [Air Datepicker](https://air-datepicker.com/): 프론트엔드용 달력 컴포넌트. vanilla JavaScript 기반이며, 언어 기본값이 러시아어인 걸 보니 러시아산인 모양
 - [Ant Design](https://ant.design/): React용 UI 컴포넌트 라이브러리
-- [ChakraUI](https://chakra-ui.com/): React 애플리케이션을 위한 간결한 모듈식
+- [ChakraUI](https://chakra-ui.com/): React 애플리케이션을 위한 간결한 모듈식 UI 컴포넌트 라이브러리
 - [daisyUI](https://daisyui.com/): Tailwind CSS의 플러그인으로, 자주 쓰는 클래스를 조합해 만든 컴포넌트 세트를 제공한다. 테일윈드조차 귀찮게 느껴질 때 유용하지만, 복잡한 커스터마이징이 필요한 경우엔 다소 불편할 수 있다.
-- [Headless UI](https://headlessui.dev/): React와 Vue용 UI 컴포넌트
+- [Headless UI](https://headlessui.com/): React와 Vue용 UI 컴포넌트
 - [Mantine](https://mantine.dev/): React용 UI 컴포넌트 라이브러리
 - [Material UI](https://mui.com/material-ui/): React용 UI 컴포넌트 모음
-- [NextUI](https://nextui.org/): React용 UI 컴포넌트 라이브러리
-- [Reach UI](https://reach.tech/): React와 Vue용 UI 컴포넌트
+- [HeroUI](https://www.heroui.com/): React용 UI 컴포넌트 라이브러리. 예전 이름은 NextUI(2025년 1월 변경)
+- [Reach UI](https://reach.tech/): React용 접근성 중심 UI 컴포넌트
 - [React Bits](https://reactbits.dev/): React 기반 웹/앱에서 쓸 수 있는 애니메이션 + 인터렉티브 UI 컴포넌트 모음
 - [Toast UI Grid](https://ui.toast.com/tui-grid): 줄여서 TUI Grid. NHN에서 만들었고 MIT 라이선스의 오픈 소스 그리드. 가볍게 쓰기 좋지만 대응이 ~~조금~~ 많이 느리다.
 - [Tom Select](https://tom-select.js.org/): 셀렉트박스. vanilla JavaScript 기반
-- ✨[shadcn/ui](https://ui.shadcn.com/): React용 UI 컴포넌트 컬렉션. 소스 코드를 복사해 커스터마이징하는 방식으로, 전통적인 라이브러리와 차이가 있다. Tailwindd CSS와 [Radix UI](https://www.radix-ui.com/) 기반으로 만들어졌다. 사실 CSS 프레임워크라기보단 UI 컴포넌트 라이브러리에 가깝다.
+- ✨[shadcn/ui](https://ui.shadcn.com/): React용 UI 컴포넌트 컬렉션. 소스 코드를 복사해 커스터마이징하는 방식으로, 전통적인 라이브러리와 차이가 있다. Tailwind CSS와 [Radix UI](https://www.radix-ui.com/) 기반으로 만들어졌다. 사실 CSS 프레임워크라기보단 UI 컴포넌트 라이브러리에 가깝다.
 
 ### 아이콘 라이브러리
 
@@ -263,10 +262,10 @@ tags:
 PaaS 중에 유명한 것들은 대체로 웹 앱 소스를 올리면 대신 빌드와 배포를 해주는 클라우드 서비스들이다.
 
 - [Heroku](https://www.heroku.com/): 애플리케이션 개발과 배포를 위한 PaaS 서비스. 초반에 있었다는 일부 무료 정책(앱 5개까지 무료)은 없어진 모양이다. 다음 목록은 추천 받은 대체제들: [Koyeb](https://www.koyeb.com/), [Fly.io](https://fly.io/), [Northflank](https://northflank.com/)
-- [Kubernetes](https://kubernetes.io/): 통칭 K8s, 컨테이너화된 애플리케이션을 관리하고 배포하기 위한 오픈 소스 플랫폼이다. 기존 PaaS 범주와 비슷하지만 다르다고 한다. [공식 문서 링크](https://kubernetes.io/docs/concepts/overviw/). "컨테이너화된 애플리케이션을 배포, 관리, 확장할 때 수반되는 다수의 수동 프로세스를 자동화하는 오픈 소스 컨테이너 오케스트레이션 플랫폼"이라 소개된다.
+- [Kubernetes](https://kubernetes.io/): 통칭 K8s, 컨테이너화된 애플리케이션을 관리하고 배포하기 위한 오픈 소스 플랫폼이다. 기존 PaaS 범주와 비슷하지만 다르다고 한다. [공식 문서 링크](https://kubernetes.io/docs/concepts/overview/). "컨테이너화된 애플리케이션을 배포, 관리, 확장할 때 수반되는 다수의 수동 프로세스를 자동화하는 오픈 소스 컨테이너 오케스트레이션 플랫폼"이라 소개된다.
 - [cloudtype](https://cloudtype.io/): 최스님이 알려줌. 안써봄
 - [smolsite](https://smolsite.zip): 스몰사이트, ZIP으로 압축해서 업로드하면 무료로 호스팅 해줌
-- [Vercel](https://vercel.com/): 프론트엔드용 클라우드 플랫폼. Next.js의 개발사이기도 하다. 정적 사이트와 Jamstack 이키텍처에 최적화되어 있다고 한다.
+- [Vercel](https://vercel.com/): 프론트엔드용 클라우드 플랫폼. Next.js의 개발사이기도 하다. 정적 사이트와 Jamstack 아키텍처에 최적화되어 있다고 한다.
 - ✨[Netlify](https://www.netlify.com/): 정적 웹사이트 및 프론트엔드 애플리케이션을 빠르고 쉽게 배포할 수 있는 클라우드 기반 플랫폼. 웹 앱 배포 및 관리를 위한 다양한 기능을 제공한다. 주요 특징으로 자동 빌드 및 배포, 서버리스, 글로벌 CDN, 커스텀 도메인, 무료 SSL 인증서 등이 있다. 뭔지 모르겠지만 JAMstack(?) 아키텍처와 잘 맞는다고 함. 💰 무료 사용 중엔 월 100GB의 트래픽 제한이 있다.
 - ✨[Cloudflare Developer Platform](https://www.cloudflare.com/ko-kr/developer-platform/): Cloudflare의 엣지 기반 웹 애플리케이션 개발 플랫폼. V8 아이솔레이트 기반 서버리스 런타임 Workers가 중심이라 콜드 스타트가 거의 없다. 정적 호스팅(Pages), S3 호환 오브젝트 스토리지(R2, 이그레스 요금 없음), 키-값 저장소(KV), 상태 저장 객체(Durable Objects), 메시지 큐(Queues), 벡터 DB(Vectorize)를 조합해 쓴다. DB인 D1은 SQLite 기반으로 30일 내 시점 복구(Time Travel)와 읽기 복제본을 지원하며, Durable Objects의 내장 스토리지도 SQLite다. 💰 무료 플랜 있음. Workers 하루 10만 요청 무료, 유료는 월 최소 $5(🗓️ 2026-09-20)
 
@@ -280,7 +279,7 @@ PaaS 중에 유명한 것들은 대체로 웹 앱 소스를 올리면 대신 빌
 - [Google Cloud Platform (GCP)](https://cloud.google.com/?hl=ko)
 - [Azure](https://azure.microsoft.com/)
 - [Oracle Cloud Infrastructure (OCI)](https://www.oracle.com/kr/cloud/): 오라클 OCI. 💰 얘네도 무료 제공량이 있음
-- [Pulumi](https://www.pulumi.com/}): JavaScript 코드로 클라우드 인프라를 관리하는 IaC 서비스. 개인 용도는 무료(🗓️ 2023-09-13)
+- [Pulumi](https://www.pulumi.com/): TypeScript/JavaScript, Python, Go, C#, Java 같은 범용 언어 코드로 클라우드 인프라를 관리하는 IaC 서비스. 개인 용도는 무료(🗓️ 2023-09-13)
 
 ℹ️ IaC(Infrastructure as Code): 코드를 사용하여 수동 프로세스가 아닌 자동으로 인프라를 정의하고 관리하는 방법론의 일종
 
@@ -298,6 +297,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Apache HTTP Server](https://www.apachelounge.com/download): the 웹 서버. 검색으론 다운로드 링크 찾기 힘듬.
 - [nginx](https://nginx.org/): the 웹 서버
 - ✨[copyparty](https://github.com/9001/copyparty): Python만 있으면 실행 가능한 파일 서버. 의존하는 라이브러리는 하나도 없으면서, HTTP, 웹 브라우저 접속, WebDAV, FTP, TFTP, SMB/CIFS, zeroconf, 미디어 인덱싱, 검색, 썸네일 생성, 압축 다운로드까지 뭐 안되는 게 없다. 업/다운로드는 조각별 해시와 병렬 연결 기반으로 작동한다.
+- [Samba](https://www.samba.org/): Linux/Unix 계열 OS에서 Windows 파일 공유 프로토콜(SMB)을 쓸 수 있게 해주는 오픈소스 서버. 서버에 설치하면 Windows 탐색기에서 `\\서버주소\공유폴더`로 바로 접속할 수 있고, 프린터 공유도 된다. 시놀로지 같은 NAS의 Windows 파일 공유도 Samba 기반이다. Windows Server 없이 Active Directory 도메인 컨트롤러 역할도 할 수 있다.
 
 ### CDN
 
@@ -321,11 +321,11 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ### 프로세스 매니저
 
-- [PM2](https://pm2.io/): Node.js 앱을 운영하는데 자주 쓰이는 프로세스 매니저. 자동 재시작, 로드 밸런싱, 모니터링, 로그 관리, 무중다 배포(Zero downtime deployment) 등의 기능을 제공한다.
+- [PM2](https://pm2.io/): Node.js 앱을 운영하는데 자주 쓰이는 프로세스 매니저. 자동 재시작, 로드 밸런싱, 모니터링, 로그 관리, 무중단 배포(Zero downtime deployment) 등의 기능을 제공한다.
 
 ### 메시지 브로커(메시지 큐 시스템)
 
-- [Apache Kafka](https://kafka.apache.org/): 카프카. 아파치 소프트웨어 재단이 스칼라로 개발한 오픈 소스 분산 스트리밍 플랫폼. '메시지 브로커 프로젝트' 혹은 '분산 환경에서 사용되는 데이터 스트리밍 플랫폼'으로 소개된다. 여러 데이터베이스의 동기화 작업이나, 비동기로 메시지를 주고 받을 때 사용한다(데이터 입출력도 여기에 해당함). 에이전트를 설치하는 방식이라 카더라.
+- [Apache Kafka](https://kafka.apache.org/): 카프카. LinkedIn에서 Scala와 Java로 개발해 아파치 소프트웨어 재단에 기증한 오픈 소스 분산 스트리밍 플랫폼. '메시지 브로커 프로젝트' 혹은 '분산 환경에서 사용되는 데이터 스트리밍 플랫폼'으로 소개된다. 여러 데이터베이스의 동기화 작업이나, 비동기로 메시지를 주고 받을 때 사용한다(데이터 입출력도 여기에 해당함). 브로커 서버 클러스터를 띄우고, 애플리케이션은 클라이언트 라이브러리로 메시지를 보내고 받는 방식이다.
 - [RabbitMQ](https://www.rabbitmq.com/): MQTT, AMQP를 구현한 오픈 소스 메시지 브로커. Erlang으로 만들어졌다(얼랭?). 사용자 요청의 비동기 처리, 앱 간 메시지 교환, 분산 시스템에서의 메시지 브로커링 등에 활용된다.
 
 ### 메일 서버
@@ -337,7 +337,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ### DBMS
 
-- ⭐[SQLite](https://www.sqlite.org/index.html): 오픈 소스 RDBMS. 매우 가벼워서 보통 서버가 아닌 소프트웨어에 내장시키는 임베디드용으로 쓰인다. ACID 특성을 준수하는 기능과 트랜잭션을 지원한다. 시스템이 매우 안정적이라 프로시저 같은 추가 기능이 필요한 게 아니라면 서버용으로 써도 된다고 하는 사람도 있다. 에스큐엘라이트 혹은 시퀄라이트라고 읽는다. 경량 DB라서 SQL 표준 기능이 일부 빠져있거나 제한적으로 제공한다. 예를 들어 외래키는 기본적으로 비활성화되어 있고 사용 제한이 있다. 그리고 프로시저는 미지원, 트리거와 윈도우 함수 등은 부분적으로 지원한다. 동시성 제어와 격리 수준도 다른 DBMS만큼 세밀하지 않아 여러 사용자의 동시 쓰기 시 충돌 가능성이 있다. 따라서 SQLite를 서버에서 사용한다면 읽기 전용으로만 설계하고, 쓰기는 다른 수단을 마련할 것. 그리고 기본적으로 체크섬을 수행하지 않기 때문에, 디스크 손상으로 인한 데이터 무결성을 보장하지 않는다는 점은 주의해야 한다.
+- ⭐[SQLite](https://www.sqlite.org/index.html): 오픈 소스 RDBMS. 매우 가벼워서 보통 서버가 아닌 소프트웨어에 내장시키는 임베디드용으로 쓰인다. ACID 특성을 준수하는 기능과 트랜잭션을 지원한다. 시스템이 매우 안정적이라 프로시저 같은 추가 기능이 필요한 게 아니라면 서버용으로 써도 된다고 하는 사람도 있다. 에스큐엘라이트 혹은 시퀄라이트라고 읽는다. 경량 DB라서 SQL 표준 기능이 일부 빠져있거나 제한적으로 제공한다. 예를 들어 외래키는 기본적으로 비활성화되어 있고 사용 제한이 있다. 그리고 프로시저는 미지원, 트리거는 부분적으로 지원한다(FOR EACH ROW만 가능). 윈도우 함수는 3.25.0(2018년)부터 지원한다. 동시성 제어와 격리 수준도 다른 DBMS만큼 세밀하지 않아 여러 사용자의 동시 쓰기 시 충돌 가능성이 있다. 따라서 SQLite를 서버에서 사용한다면 읽기 전용으로만 설계하고, 쓰기는 다른 수단을 마련할 것. 그리고 기본적으로 체크섬을 수행하지 않기 때문에, 디스크 손상으로 인한 데이터 무결성을 보장하지 않는다는 점은 주의해야 한다.
 - ⭐[PostgreSQL](https://www.postgresql.org/): 오픈 소스 RDBMS. SQL 표준을 높은 수준으로 준수하며 ACID와 트랜잭션을 지원한다. JSON이나 XML 같은 데이터 타입을 그대로 저장할 수 있고, 플러그인과 확장 모듈을 통해 사용자 정의 함수나, 데이터 타입, 인덱스 방식 등을 추가할 수 있다는 점이 기존 RDBMS들과 다르다. 예를 들어 [PGMQ](https://pgmq.github.io/pgmq/latest/) 확장을 설치하면 데이터베이스와 메시지 큐를 복잡한 구성 없이 단일 트랜잭션으로 묶을 수 있다.
 - ⭐[Redis](https://redis.io/): 인메모리 데이터베이스 중 가장 인지도 높음. 메모리에 데이터를 저장해서 속도가 빠른게 특징이며 디스크 백업 기능도 제공함.
 - [SwayDB](https://swaydb.io/?language=java): 레디스같은 인메모리 데이터베이스. 레디스처럼 서버용은 아니고 임베디드로 쓰이는 모양?
@@ -346,8 +346,8 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - [DBeaver](https://dbeaver.io): 벤더 안가리는 도구. 이클립스와 같은 프레임워크로 추정.
 - [QueryBox](http://www.querybox.com): 벤더 가리지 않고 접속할 수 있는 국산 앱. 💰 기업용은 유료.
-- [Flyway](https://flywaydb.org/): 데이터베이스의 버전 관리 도구. 마구잡이로 헤집어놓은 데이터도 원하는 시점으로 되돌리는 기능 등을 제공한다. 개발과 테스트를 위한 데이터베이스 구축에 매우 쓸만한 오픈 소스 도구.
-- ⭐[DataGrip](https://www.jetbrains.com/datagrip/): IntelliJ IDEA Ultimate 패키지에 포함된 제품. 성능은 돈 값 한다.
+- [Flyway](https://flywaydb.org/): 데이터베이스 스키마의 버전 관리(마이그레이션) 도구. 버전을 붙인 SQL 스크립트를 순서대로 적용하고 적용 이력을 관리한다. 데이터 자체를 특정 시점으로 복원하는 도구는 아니며, 마이그레이션 되돌리기(undo)는 💰 유료 에디션 기능이다. 개발과 테스트를 위한 데이터베이스 구축에 매우 쓸만한 오픈 소스 도구.
+- ⭐[DataGrip](https://www.jetbrains.com/datagrip/): JetBrains의 데이터베이스 전용 IDE. IntelliJ IDEA Ultimate에도 같은 데이터베이스 도구가 플러그인으로 들어 있다. 성능은 돈 값 한다.
 
 ### ERD
 
@@ -364,7 +364,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ### 유닛 테스트 프레임워크
 
-- [JUnit](https://junit.org): Java 테스팅 프레임워크. JUnit Platform + JUnit Jupiter + JUnit Vintage 세 개를 합친 JUnit 5 버전이 나왔음. (🗓️ 2023-02-15)
+- [JUnit](https://junit.org): Java 테스팅 프레임워크. JUnit Platform + JUnit Jupiter + JUnit Vintage 세 개를 합친 JUnit 5 버전이 나왔음. 2025년 9월에는 Java 17 이상을 요구하는 JUnit 6가 나왔다.
 - [AssertJ Core](https://assertj.github.io/doc/): 테스트용 Java 라이브러리. Spring boot starter 라이브러리에 포함돼 있다. (사실 JUnit도 같이 있음) 들리는 말로는 요게 더 좋다고 함.
 - [Mocha](https://mochajs.org/): 오래된 JavaScript 테스팅 프레임워크. 이하 모카
 - [Chai](https://www.chaijs.com/): JavaScript용 Assertion 라이브러리. 가독성 좋고 유연한 문법을 제공한다. 보통 모카와 같이 쓴다.
@@ -399,24 +399,24 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - ✨[Let's Encrypt](https://letsencrypt.org/): 비영리 단체인 [ISRG, Internet Security Research Group](https://www.abetterinternet.org/)에서 제공하는 TLS(SSL) 인증서 무료 발급 사이트. 
   - ✨[certbot](https://certbot.eff.org/): *Let's Encrypt*에서 발급하는 TLS 인증서를 쉽게 관리하게 도와주는 오픈 소스 소프트웨어. [EFF(Electronic Frontier Foundation)](https://www.eff.org/)에서 만들었고 인증서 자동 갱신 같은 작업을 지원한다.
-- [HashiCorp Vault](https://www.vaultproject.io/): 비밀번호 관리, 암호화 키 관리, 접근 제어 등을 통합 제공하는 오픈 소스. 암호화 키를 관리하는 용도로 쓴다. 클라우드, 온프레미스 모두 지원한다. 엔터프라이즈 버전은 전용 서버가 제공되지만 무료 버전은 직접 설치해야 한다.
+- [HashiCorp Vault](https://www.vaultproject.io/): 비밀번호 관리, 암호화 키 관리, 접근 제어 등을 통합 제공하는 소프트웨어. 2023년에 라이선스가 BSL로 바뀌어 지금은 오픈 소스가 아니라 소스 공개(source-available) 방식이다. 오픈 소스 포크로 OpenBao가 있다. 암호화 키를 관리하는 용도로 쓴다. 클라우드, 온프레미스 모두 지원한다. 엔터프라이즈 버전은 전용 서버가 제공되지만 무료 버전은 직접 설치해야 한다.
 - ✨[Bitwarden](https://bitwarden.com/): 비밀번호/인증정보 관리 서비스. 암호화된 저장소(Vault)에 인증정보를 저장하고, 브라우저 확장이나 앱을 통해 로그인할 때 자동으로 입력한다. 로그인 비밀번호, 패스키, OTP 등을 관리하는 Password Manager와 API key, 데이터베이스 비밀번호 등을 관리하는 Secrets Manager로 나뉜다. 오픈소스라 서버에 직접 설치해 운영할 수도 있다.
 
 
 ## 10. 프로그래밍 언어 Programming Language
 
-- ✨[Rust](https://www.rust-lang.org/): 가비지 컬렉션(GC)을 사용하지 않는 메모리 안전성(memory safe)을 추구하는 언어. 마찬가지로 GC가 없지만 memory unsafe한 C와 C++의 대체제로 꼽힌다. [Mozilla Research](https://research.mozilla.org/)에서 개발했다. 성능이 중요한 네이티브 앱, 웹 서버, CLI 도구, 임베디드 시스템이나 OS 수준의 코드를 개발할 때 적합하다.
+- ✨[Rust](https://www.rust-lang.org/): 가비지 컬렉션(GC)을 사용하지 않는 메모리 안전성(memory safe)을 추구하는 언어. 마찬가지로 GC가 없지만 memory unsafe한 C와 C++의 대체제로 꼽힌다. [Mozilla Research](https://research.mozilla.org/)에서 개발을 시작했고, 지금은 2021년에 설립된 Rust Foundation이 관리한다. 성능이 중요한 네이티브 앱, 웹 서버, CLI 도구, 임베디드 시스템이나 OS 수준의 코드를 개발할 때 적합하다.
 - [Elixir](https://elixir-lang.org/): BEAM(Erlang의 가상머신) 위에서 실행되는 함수형 프로그래밍 언어. 동시성과 분산 처리에 강하며, 프로세스 간의 격리(한 프로세스의 실패가 시스템 전체에 영향을 주지 않음)를 통한 안정성이 특징이다. Erlang이 Java라면 Elixir는 Kotlin에 비견된다. 디스코드는 실시간 메시징 처리를 Elixir로 구현했다고 함. 비결은 Erlang VM이 관리하는 Erlang 프로세스(OS의 프로세스나 스레드와 다른 개념)와 concurrency 지원 기능 덕분이라나...
 - [Erlang](https://www.erlang.org/): 1980년대에 통신 시스템 구축을 위해 만들어진 언어(그래서 Erlang/OTP, Open Telecom Platform이라 함). 짧은 지연시간, 견고함, 내결함성, 분산 시스템 지원 등이 특징이다. Java와 유사하게 다른 언어가 컴파일하는 가상머신(Erlang의 VM, BEAM이라 부른다)에서 작동한다. 
 - [Ada](https://ada-lang.io/): GC를 사용하지 않는 메모리 안전성을 추구하는 언어. 항공, 방위, 우주 산업처럼 높은 수준의 안전성과 정확성이 요구되는 시스템에서 쓰인다고 한다.
-- [Zig](https://ziglang.org/): GC를 사용하지 않는 메모리 안전성을 추구하는 언어. 셋 중 가장 최신 언어다(Ada의 표준화는 1983년, Rust의 최초 릴리스가 2010년, Zig는 2015년에 개발 시작).
-- [Scala](https://www.scala-lang.org/): 객체 지향 프로그래밍과 함수형 프로그래밍을 결합한 개발 언어. 왜인지 모르겠지만 개발자 설문조사 언어별 평균연봉 항목에서 늘 상위권을 차지한다. Java 기반이며 JVM에서 실행된다.
+- [Zig](https://ziglang.org/): GC를 사용하지 않는 시스템 프로그래밍 언어. C를 대체하는 것이 목표다. Rust나 Ada처럼 메모리 안전성을 보장하지는 않지만, 디버그 빌드에서 경계 검사 같은 런타임 안전 검사를 제공한다. 셋 중 가장 최신 언어다(Ada의 표준화는 1983년, Rust는 2010년 공개 후 2015년 1.0 출시, Zig는 2015년에 개발 시작).
+- [Scala](https://www.scala-lang.org/): 객체 지향 프로그래밍과 함수형 프로그래밍을 결합한 개발 언어. 왜인지 모르겠지만 개발자 설문조사 언어별 평균연봉 항목에서 늘 상위권을 차지한다. JVM에서 실행되며 Java 라이브러리를 그대로 가져다 쓸 수 있다.
 - [Kotlin](https://kotlinlang.org/): JVM에서 실행되는 Java와 상호 운용 가능한 언어. 안드로이드 개발에 주로 쓰인다. 네이티브, JavaScript(?)까지 지원한다고 하며 기존의 Java 코드를 호환해줘서 그대로 사용할 수 있다고 한다.
 - [Apache Groovy](https://groovy-lang.org/): JVM에서 작동하는 동적 타입 프로그래밍 언어(? 그게 뭔데). Java, Python, Ruby 등의 언어에서 영향을 받았다 한다. 
 - ✨[Go](https://golang.org): 한 때 세계에서 가장 돈을 많이 버는 프로그래밍 언어로 집계되기도 한 개발 속도와 실행 속도 둘 다 빠른 획기적인 언어라고 함. 언어 자체가 경량이라 늘 쓰던것만 쓴다는 소소한 단점이 있지만, 그만큼 빠르고 쉽게 익힐 수 있다. 간단한 API 서버나 백엔드 애플리케이션 개발에 적합하다.
 - [Dart](https://dart.dev/): Google이 멀티 플랫폼 작동을 목적으로 만든 언어. 문법은 C와 비슷. Java처럼 DVM(Dart VM) 상에서 작동하거나 네이티브 컴파일을 따로 한다.
 - ⭐[TypeScript](https://www.typescriptlang.org/): JavaScript의 슈퍼셋(superset)으로, 이름처럼 정적 데이터 타입이 추가되어 컴파일 에러 검출이 가능한 게 대표적인 특징이다. 컴파일 타임이 존재하며 JavaScript 코드로 변환된다.
-- [Mojo](https://www.modular.com/mojo): Python의 슈퍼셋. Python의 느린 속도를 개선하고 저수준의 제어가 가능한 것이 특징. Python 3.x를 완벽하게 호환한다.
+- [Mojo](https://www.modular.com/mojo): Python 문법을 바탕으로 만든 언어. Python의 느린 속도를 개선하고 저수준의 제어가 가능한 것이 특징. Python 코드를 그대로 실행할 만큼 완전히 호환되지는 않고, Python 모듈을 불러와 함께 쓰는 방식이다.
 - [Jsonnet](https://jsonnet.org/): 환경 설정용 언어(A configuration language). 오직 JSON 데이터를 만들기 위한 언어로, 기존 JSON에선 불가능하던 변수 참조, 조건 분기, 함수, import 등의 기능을 사용할 수 있다.
 
 ### 언어 변환 및 분석
@@ -434,7 +434,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ## 12. 크로스 플랫폼 개발
 
-- ✨[Electron](https://electronjs.org/): 크로스 플랫폼 데스크탑 앱 개발 프레임워크. 오픈 소스고 JavaScript 기반이다. VSCode, Atom, Notion desktop 등이 이걸로 만들어짐. 
+- ✨[Electron](https://electronjs.org/): 크로스 플랫폼 데스크탑 앱 개발 프레임워크. 오픈 소스고 JavaScript 기반이다. VSCode, Atom(2022년 단종), Notion desktop 등이 이걸로 만들어짐. 
 - [Tauri](https://tauri.app/): 크로스 플랫폼 앱 개발 프레임워크(안드로이드나 iOS도 되는 모양). 일렉트론의 경쟁 모델이다. OS의 네이티브 웹 런타임을 활용하며 백엔드는 Rust, 프론트엔드는 JavaScript 기반이다. React나 Vue 등의 대부분의 프론트엔드용 프레임워크를 지원한다. 일렉트론보다 가볍고 빠르며, 더 나은 보안을 장점으로 내세운다.
 
 
@@ -442,14 +442,14 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ### 다이어그램, UML
 
-- [Balsamiq](https://balsamiq.com/wireframes/): UML, 와이어프레임 등을 위한 드로잉 앱. 좋지만 💰 무료 플랜이 없는 게 단점
+- [Balsamiq](https://balsamiq.com/wireframes/): 와이어프레임 전용 드로잉 앱. 좋지만 💰 무료 플랜이 없는 게 단점
 - [Draw.io](http://www.draw.io)
 - [Gliffy](http://www.gliffy.com)
-- [StarUML](http://staruml.sourceforge.net/ko)
+- [StarUML](https://staruml.io/)
 - ✨[chart.xkcd](https://timqian.com/chart.xkcd/): JavaScript로 만드는 차트. 결과물은 svg로 나옴. 발로 그린 것 같은 모양새가 특징
 - [eraser](https://www.eraser.io/pricing): 마크다운 노트와 드로잉 앱을 합체시킨 신박한 물건. 엔지니어링 팀을 위한 화이트보드라 소개된다. 키보드로 플로우 차트 그리기 수월하다. Diagram as Code, 코멘트 기능 지원. 💰 무료 플랜 있음
 - ⭐[Excalidraw](https://excalidraw.com/): 웹 전용 드로잉 앱. eraser에 비해 가볍게 쓰기 좋다. 기본 기능은 무료로 사용 가능하고 워크스페이스나 자동 클라우드 동기화 같은 건 💰 유료
-- [Mermaid](https://mermaid.js.org/): 간단한 텍스트 구문을 이용해 다이어그램을 생성해주는 JavaScript 기반 라이브러리. 이런걸 Diagram as Code라고 한다. 플로우 차트, 간트 차트, 클래스 다이어그램, Git 그래프, 시퀀스 다이어그램, 클래스 다이어그램, ERD 등을 지원한다. 더 자세한 내용은 [여기](https://mermaid.js.org/intro/)서 확인.
+- [Mermaid](https://mermaid.js.org/): 간단한 텍스트 구문을 이용해 다이어그램을 생성해주는 JavaScript 기반 라이브러리. 이런걸 Diagram as Code라고 한다. 플로우 차트, 간트 차트, 클래스 다이어그램, Git 그래프, 시퀀스 다이어그램, ERD 등을 지원한다. 더 자세한 내용은 [여기](https://mermaid.js.org/intro/)서 확인.
 - ⭐[tree.nathanfriend.com](https://tree.nathanfriend.com/): 트리 구조의 텍스트 기반 다이어그램을 생성해주는 사이트. 입력한 값은 URL의 쿼리 스트링에 포함되기 때문에 공유가 쉽다.
 
 ### 마인드맵
@@ -470,7 +470,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Awesome list of free CSS Generator - DEV Community](https://dev.to/jon_snow789/awesome-list-of-free-css-generator-293k): CSS 코드 생성기 모음
 - [component.gallery](https://component.gallery/): CSS 프레임워크와 디자인 시스템 같은 것을 모아놓은 사이트
 - ✨[Figma](https://www.figma.com): 유우우우명한 UI 디자인 툴. 💰 기본은 무료고 비공개 프로젝트를 여러 명에게 공유할 땐 유료
-- [Fluent Icons](https://fluenticons.co/): 마소의 오픈 소스 아이콘 저장소. 마소가 만든건 아님. SVG 혹은 PNG로 받을 수 있다.
+- [Fluent Icons](https://fluenticons.co/): 마소의 오픈 소스 아이콘(Fluent UI System Icons)을 검색해서 받을 수 있는 사이트. 사이트 자체는 마소가 만든건 아님. SVG 혹은 PNG로 받을 수 있다.
 - [Framer](https://www.framer.com/): 노코드 웹사이트 빌더. 코드 없이 웹사이트 만드는 게 주요 기능인데, 최소 기능 제품(MVP)이나 개념 증명(POC)에 활용하기 좋다. 제품의 마케팅이나 소개 페이지, 간단한 포트폴리오 등을 빠르게 만드는 데도 좋다.
 - [loading.io](https://loading.io/): 로딩 이미지, 패턴, 텍스트 등을 받을 수 있는 사이트. 무료버전인 경우 색 정도밖에 못바꿈.
 - [ThemeForest](https://themeforest.net/): 언어, 엔진, 프레임워크 별 테마(HTML과 CSS 묶음. 필요하면 JS까지) 파는 사이트
@@ -489,13 +489,13 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ### VPN
 
-- [OpenVPN GUI](https://github.com/OpenVPN/openvpn-gui): OpenVPN 커뮤니티 버전의 클라이언트 앱. 공식 앱의 이름은 OpenVPN Connect이며 OpenVPN GUI와는 다르다. VPN 설정과 같은 네트웤에서도 앱에 따라 차이가 있을 수 있다. 예를 들어 OpenVPN Connect로 특정 VPN에 붙었더니 인터넷 먹통 현상이 발생했는데, OpenVPN GUI에선 같은 문제가 발생하지 않음.
+- [OpenVPN GUI](https://github.com/OpenVPN/openvpn-gui): OpenVPN 커뮤니티 버전의 클라이언트 앱. 공식 앱의 이름은 OpenVPN Connect이며 OpenVPN GUI와는 다르다. VPN 설정과 같은 네트워크에서도 앱에 따라 차이가 있을 수 있다. 예를 들어 OpenVPN Connect로 특정 VPN에 붙었더니 인터넷 먹통 현상이 발생했는데, OpenVPN GUI에선 같은 문제가 발생하지 않음.
 - [Surfshark](https://surfshark.com): 접속 국가 변조용 💰 유료 VPN
 
 ### 트래픽 캡처
 
-- [Fiddler](http://www.telerik.com/fiddler): 네트워크 디버깅 도구. 파폭은 SSL 인증서 때문에 빡칠 수 있다. 💰 유료
-- [Wirehsark](https://www.wireshark.org/download.html): 패킷 추적 도구.
+- [Fiddler](http://www.telerik.com/fiddler): 네트워크 디버깅 도구. 파폭은 SSL 인증서 때문에 빡칠 수 있다. Windows용 Fiddler Classic은 무료, 크로스 플랫폼판인 Fiddler Everywhere는 💰 유료
+- [Wireshark](https://www.wireshark.org/download.html): 패킷 추적 도구.
 
 ### IP 확인
 
@@ -569,7 +569,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - [stripe](https://stripe.com): 결제 대행 웹 앱. 해외판 PG사라고 생각하면 된다. 노션과 험블번들에서 쓰더라.
 - [PortOne](https://portone.io/korea/ko): 30분이면 된다는 통합 결제 서비스. 이 서비스는 PG의 PG에 가깝다(?).
-- [i'mport](https://www.iamport.kr): 아임포트. 결제/본인인증 중계 서비스. 예를 들면 쇼핑몰과 PG사(혹은 신용조회회사)의 중간에 위치한다고 보면 됨.
+- 🚧[i'mport](https://www.iamport.kr): 아임포트. 결제/본인인증 중계 서비스. 지금은 위의 PortOne으로 이름이 바뀌어서 이 주소는 열리지 않는다. 예를 들면 쇼핑몰과 PG사(혹은 신용조회회사)의 중간에 위치한다고 보면 됨.
 
 
 ## 18. AI
@@ -579,9 +579,17 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [ChatGPT](https://chat.openai.com/): OpenAI의 LLM 챗봇
 - [Claude](https://claude.ai/): Anthropic의 LLM 챗봇. 발음은 '클로드'
 - [Gemini](https://gemini.google.com/): Google의 LLM 챗봇
-- [NotebookLM](https://gemini.google.com/): 젬미니 기반의 메모 및 리서치 도구. 일반적인 챗봇이 인터넷이나 미리 학습한 데이터를 기반으로 답변하는 것과 다르게, 사용자가 직접 업로드한 자료(PDF, 텍스트, 웹사이트 등) 내에서만 데이터를 찾아 답변하는 게 특징이다.
+- [NotebookLM](https://notebooklm.google.com/): 젬미니 기반의 메모 및 리서치 도구. 일반적인 챗봇이 인터넷이나 미리 학습한 데이터를 기반으로 답변하는 것과 다르게, 사용자가 직접 업로드한 자료(PDF, 텍스트, 웹사이트 등) 내에서만 데이터를 찾아 답변하는 게 특징이다.
 - [Grok](https://grok.com/): xAI의 LLM 챗봇
 - ✨[Jev](https://typesafe.ai/): TypeSafe AI의 System One 모델. LLM의 지식은 유지하되 텍스트 생성을 버리고, 상태와 함께 선택지가 정해진 질문(Choice, Score, Noul)을 보내면 판단과 확률, 신뢰도만 내놓는다. 토큰을 하나씩 생성하지 않고 답을 한 번에 내기 때문에 기존 최고 성능 모델보다 40~200배 빠르고(응답 70~500ms) 약 444배 저렴하다고 한다. 분류, 라우팅, 점수 매기기처럼 코드 안의 판단 로직용으로 적합하다. 💰 입력 토큰 종량제($0.042/MTok), 출력 토큰은 무료. 🗓️ 2026-09-24 기준, 누구나 가입 가능하다고 공지했지만 실제로는 가입이 안 된다.
+
+### 로컬 실행용 오픈 웨이트 모델
+
+ℹ️ 모델 파일을 한 번 내려받으면 인터넷 없이 내 PC에서 돌릴 수 있는 모델들. 실행하려면 Ollama나 LM Studio 같은 실행 앱이 따로 필요하다.
+
+- [Gemma 4](https://deepmind.google/models/gemma/gemma-4/): Google DeepMind의 오픈 웨이트 AI 모델. Gemini 3와 같은 기술로 만들었으며, 폰에서도 도는 E2B/E4B부터 PC용 26B MoE, 31B까지 여러 크기로 제공한다. 전 모델이 이미지와 영상을 입력으로 받고, 함수 호출과 JSON 출력을 기본 지원해 에이전트 용도로도 쓸 수 있다. Apache 2.0 라이선스라 상업적으로도 자유롭게 쓸 수 있다. 🗓️ 2026-04-02 공개.
+- [Qwen](https://qwen.ai/): 알리바바의 오픈 웨이트 AI 모델 시리즈. Hugging Face와 Ollama에서 가장 많이 내려받는 오픈 모델 계열 중 하나로, 1B 미만 초소형부터 대형까지 크기가 다양해 PC 사양에 맞춰 고르기 좋다. 최신 Qwen 4는 100만 토큰 컨텍스트와 이미지 입력을 지원하고 코딩과 에이전트 작업에 강하다. 최신 모델은 Apache 2.0 라이선스다. 🗓️ 2026-12-05 기준, Qwen 4는 35B-A3B 모델(양자화 버전 약 36GB) 하나만 공개됐다.
+- [gpt-oss(Open Source Software)](https://openai.com/index/introducing-gpt-oss): OpenAI의 오픈 웨이트 AI 모델. 20B와 120B 두 가지 크기가 있으며, 20B는 메모리 16GB 정도의 PC에서도 돌아간다. 추론 강도(low/medium/high) 조절, 함수 호출, 구조화된 출력을 지원하고 추론 과정을 전부 볼 수 있다. 텍스트 전용이라 이미지 입력은 안 된다. Apache 2.0 라이선스. 🗓️ 2025-08 공개.
 
 ### 코딩 에이전트
 
@@ -604,7 +612,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - [OpenClaw](https://openclaw.ai/): 로컬 환경에서 돌아가는 오픈 소스 자율 AI 에이전트. 단순 대화형 챗봇이 아니라 사용자 OS를 직접 제어할 수 있는 권한을 가지고 있어서, 텔레그램/슬랙/디스코드 같은 메신저로 원격에서 명령을 내려 로컬 작업을 수행하게 할 수 있다. 앤트로픽과의 상표권 문제로 Clawdbot -> Moltbot을 거쳐 지금 이름으로 정착함.
 - ⭐[Hermes Agent](https://hermes-agent.nousresearch.com/): Nous Research의 자율형 오픈 소스 AI 에이전트. 작업 경험을 바탕으로 스스로 스킬을 만들고 개선하며, 기억을 축적하는 학습 루프를 내장하고 있음. CLI, Docker, 백엔드 서버 환경 등에서 독립적으로 실행할 수 있고, 메신저 봇이나 API 서버 형태로도 활용할 수 있음. 💰 에이전트 자체는 무료지만, 연결하는 모델이나 외부 서비스에 따라 API 사용료나 구독 비용이 별도로 발생함.
-- [Hermit](https://hermit-ai.com/): 파일 중심(File-first)의 자율형 AI 애플리케이션 런타임. Git 저장소 안에서 에이전트의 역할, 데이터, 워크플로 등을 파일로 관리하며, Hermes와 비슷하게 자신의 프롬프트/스킬/워크플로를 개선하는 학습 루프를 내장하고 있음. 자율 에이전트이면서 파일과 Git을 기반으로 지속적으로 진화하는 애플리케이션 시스템을 만드는 데 초점을 둔 프로젝트. 📅 아직 
+- [Hermit](https://hermit-ai.com/): 파일 중심(File-first)의 자율형 AI 애플리케이션 런타임. Git 저장소 안에서 에이전트의 역할, 데이터, 워크플로 등을 파일로 관리하며, Hermes와 비슷하게 자신의 프롬프트/스킬/워크플로를 개선하는 학습 루프를 내장하고 있음. 자율 에이전트이면서 파일과 Git을 기반으로 지속적으로 진화하는 애플리케이션 시스템을 만드는 데 초점을 둔 프로젝트.
 - [Claude Cowork](https://claude.com/product/cowork): Claude Code의 에이전틱 아키텍처를 코딩 밖 업무로 확장한 서비스. 작업 목표만 지정하면 로컬 파일과 외부 도구를 다루며 여러 단계 작업을 자율 수행함. 클라우드 세션(베타)이라 데스크톱을 닫아도 계속되고 웹/데스크톱/모바일을 오가며 이어 쓸 수 있음. Skills, Plugins, Connectors를 활용하며 서브에이전트 병렬 처리가 강점. 💰 유료 플랜 전용 🗓️ 2026-09, [Cowork 브랜드는 사라지고 일반 채팅에 통합되는 중](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork).
 
 ### 에이전트 개발 환경(ADE) / 오케스트레이션
@@ -628,7 +636,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/): Claude Code를 실제로 돌리는 엔진(agent loop, 툴 관리, 컨텍스트 관리)을 Python/TypeScript 라이브러리로 그대로 꺼내 쓸 수 있게 만든 SDK. 파일 읽기/쓰기, bash 실행, MCP 확장 같은 도구들이 기본 내장되어 있고, 개발자가 시스템 프롬프트/툴셋/권한 범위를 코드로 직접 짜서 용도별 에이전트를 만드는 방식. 예전 이름은 'Claude Code SDK'. ℹ️ 공식적으론 Anthropic 모델만 쓸 수 있다고 하는데... API 게이트웨이를 중간에 붙여서 저렴한 모델로 바꿔치기하는 꼼수(budget mode)가 있다. 
 - [CrewAI](https://docs.crewai.com/): 에이전트에게 역할, 목표, 배경 이야기를 하나씩 정해줘서 여러 에이전트가 한 팀처럼 나눠서 일하게 만드는 프레임워크. "너는 리서처, 너는 작가"처럼 배역을 나눠주는 방식이라 구조가 직관적이고 배우기 쉬움. 주요 사용자층은 소프트웨어 개발자, 자동화 시스템 개발자, 빠르게 뭔가 만들어보고 싶은 팀
-- [Microsoft AutoGen/AG2](https://microsoft.github.io/autogen/): Microsoft의 ADK. 여러 에이전트끼리 서로 대화하면서 문제를 풀게 하는 프레임워크. 에이전트들끼리 알아서 얘기하다가 필요하면 사람이 중간에 끼어들 수도 있게 유연하게 짜여 있음. 주요 사용자층은 AI 연구자, 시스템 아키텍트, 백엔드 개발자
+- [Microsoft AutoGen/AG2](https://microsoft.github.io/autogen/): Microsoft의 ADK. 단, AG2는 AutoGen 원작자들이 2024년에 갈라져 나와 만든 커뮤니티 포크라서 Microsoft 제품은 아니다. 여러 에이전트끼리 서로 대화하면서 문제를 풀게 하는 프레임워크. 에이전트들끼리 알아서 얘기하다가 필요하면 사람이 중간에 끼어들 수도 있게 유연하게 짜여 있음. 주요 사용자층은 AI 연구자, 시스템 아키텍트, 백엔드 개발자
 - [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/): OpenAI의 ADK. 에이전트 간 작업 넘기기(handoff)와 도구 호출을 최소한의 코드로 구현할 수 있게 해줘서 간결함. 주요 사용자층은 OpenAI API 기반 앱 개발자, 빠른 프로토타이핑이 필요한 개발자다. 예전 이름은 🦗Swarm.
 - [Google ADK](https://adk.dev/): Google이 만든 에이전트 개발 도구. 단일 에이전트부터 계층적으로 얽힌 멀티 에이전트 시스템까지 구축, 디버깅, 배포를 종합적으로 지원함. 스트리밍과 멀티모달 처리에 특히 강함. 주요 사용자층은 Google Cloud/Vertex AI 기반 엔지니어, 멀티모달 AI 개발자
 - [LangGraph](https://docs.langchain.com/oss/python/langgraph/): LangChain 기반으로, 에이전트의 상태와 흐름을 '그래프(노드와 화살표)' 형태로 정밀하게 제어할 수 있는 프레임워크. 조건부 분기나 복잡한 프로덕션 워크플로를 짤 때 유용함. 주요 사용자층은 백엔드 개발자, AI 엔지니어, 엔터프라이즈 솔루션 개발자
@@ -680,11 +688,11 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - [GitMCP](https://gitmcp.io/): GitHub 저장소의 전체 코드베이스를 MCP 서버(AI-accessible documentation hubs)로 만들어준다. Gitingest가 만드는 파일은 용량이 매우 커서 LLM에 그대로 제출하면 토큰을 많이 잡아먹는데, 만약 LLM 토큰을 아끼고 싶다면 이쪽이 좋다. GitHub 저장소 URL에서 `hub.com`을 `mcp.io`로만 바꿔주면 결과가 나온다.
 - [Gitingest](https://gitingest.com/): Git 저장소의 전체 코드베이스를 LLM에 최적화된(prompt-friendly text) 마크다운 파일 하나로 만들어주는 사이트. GitHub 저장소 URL에서 `hub`만 `ingest`로 바꿔주면 바로 결과를 받아볼 수 있다.
-- [DeepWiki](https://deepwiki.org/): Git 저장소를 분석해서 사람이 읽기 위한 개요 문서를 만들어준다. 이 문서는 해당 코드베이스가 어떻게 작동하는지, 구조가 어떤지를 다이어그램과 함께 설명한다. 추가 질문을 답변해주는 AI 채팅도 지원함. 비공개 저장소는 Devin 계정과 연결해야 하는데, 💰 유료인지 아닌지는 안해봐서 몰?루
+- [DeepWiki](https://deepwiki.com/): Git 저장소를 분석해서 사람이 읽기 위한 개요 문서를 만들어준다. 이 문서는 해당 코드베이스가 어떻게 작동하는지, 구조가 어떤지를 다이어그램과 함께 설명한다. 추가 질문을 답변해주는 AI 채팅도 지원함. 비공개 저장소는 Devin 계정과 연결해야 하는데, 💰 유료인지 아닌지는 안해봐서 몰?루
 
 #### 기타
 
-- [Teachable Machine](https://teachablemachine.withgoogle.com/): Google 티처블 머신. 초등학생도 사용할 수 있는 웹 기반 머신 러닝 도구다. 아직(🗓️ 2023-12-28)은 오디오나 이미지 정도만 지원함.
+- [Teachable Machine](https://teachablemachine.withgoogle.com/): Google 티처블 머신. 초등학생도 사용할 수 있는 웹 기반 머신 러닝 도구다. 이미지, 오디오, 자세(pose) 인식 모델을 만들 수 있다.
 - [FUTUREPEDIA](https://www.futurepedia.io/): AI 관련 도구 모음 사이트
 - [GPTForge](https://gptforge.net/): GPT를 활용한 웹앱, 툴, 앱 등을 모아놓은 사이트. 누가 따로 모으는 게 아니라 만든 사람들이 껴달라고 신청하는 것 같다.
 - [Tabnine](https://www.tabnine.com/): 코파일럿 같은 코드 어시스턴트. 특징으로는 내 코드에서 모델을 학습한다는 것. 개인의 코딩 패턴, 팀 전체의 코딩 스타일 등을 학습하고 여기에 맞춰 코드를 추천해 준다고 한다. 로컬 기반 학습이라 데이터 유출 문제에서도 안심등심.
@@ -693,8 +701,6 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ## 19. 모바일
 
-- [troy](http://troy.labs.daum.net)
-- [Adobe Edge Inspect](https://creative.adobe.com/ko/products/inspect)
 - [browser-deeplink](https://github.com/hampusohlsson/browser-deeplink): 브라우저에서 앱 실행
 - [Samsung DeX](https://www.samsung.com/us/apps/dex/): 삼성 갤럭시 기기를 모니터에 연결해 데스크톱과 유사한 멀티 윈도우 환경으로 확장해주는 갤럭시 전용 기능. 연결하면 모니터엔 데스크톱 워크스페이스가, 기기 화면엔 트랙패드/키보드가 뜨는 화면 확장 방식이라 단순 미러링과는 다르다. 2017년 갤럭시 S8에 처음 탑재됐고, USB-C 케이블이나 Miracast 기반 무선으로 연결한다. Windows/macOS용 DeX PC 앱은 One UI 7부터 단종됐지만, 기기 자체에서 진입하는 DeX 모드는 계속 지원된다. 한때 지원하던 "Linux on DeX"는 안드로이드 10부터 중단됐다.
 - [Shotluma](https://shotluma.com/): iOS 앱스토어용 스크린샷 세트를 만드는 브라우저 기반 오픈소스 에디터. 앱 설명과 원본 스크린샷을 넣으면 AI 에이전트가 세트 전체를 디자인하는데, 이미지 한 장으로 뭉개지 않고 텍스트, 그라데이션, 도형, 기기 프레임을 편집 가능한 레이어로 배치하므로 생성 후 손으로 고치기 쉽다. AI 기능은 사용자의 AI 제공자 API 키로 작동하며 AI 없이 수동 편집만 해도 된다. 구글 플레이 규격은 아직 미지원이라 수동으로 비율 조정 필요함.
@@ -710,7 +716,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [TypeForm](https://www.typeform.com): 설문 조사용 웹사이트. 여태 봤던것 중 가장 깔끔. 💰 유료일듯?
 - [Chatbase](https://www.chatbase.co/): 웹사이트에 위젯처럼 간단히 추가할 수 있는 AI 챗봇.
 - [ON24](https://www.on24.com/): 웨비나(Webinar, 웹 세미나) 서비스 사이트. Why Slack에서 쓰길래 줍줍
-- [Firefox Monitor](https://monitor.firefox.com): 다른 사이트 가입할 때 사용한 내 계정 정보가 털렸는지 안털렸는지 알려줌
+- [Mozilla Monitor](https://monitor.mozilla.org): 예전 이름은 Firefox Monitor. 다른 사이트 가입할 때 사용한 내 계정 정보가 털렸는지 안털렸는지 알려줌
 - [evanw: Source Map Visualization](https://evanw.github.io/source-map-visualization/): JavaScript 소스 맵 시각화 도구
 - [sokra: source-map-visualization](https://sokra.github.io/source-map-visualization/): JavaScript 소스 맵 시각화 도구
 - [Meta Tags](https://metatags.io/): 메타 태그 만들어주는 사이트.
@@ -735,12 +741,13 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Caffeine](https://www.zhornsoftware.co.uk/caffeine/index.html): ~~월급루팡의 필수품~~ 일정시간마다 입력을 발생시켜 절전이나 수면모드로 진입하지 않게 하는 앱. 개발사는 Zhorn Software
 - [RunCat](https://runcat-dev.github.io/RunCat365/): CPU 사용량이 높을 수록 다리가 빨라지는 고양이. 트레이에 거주함.
 - ⭐[SoundSwitch](https://soundswitch.aaflalo.me): 오디오 장치가 둘 이상일 때 출력 선택을 단축키로 변경할 수 있음
-- ⭐[Meld](https://meldmerge.org/): Windows 용 GUI diff 앱. 파일 비교 후 머지까지 할 수 있고 3-way merge도 가능. macOS는 아직 지원 안함.
+- ⭐[Meld](https://meldmerge.org/): GUI diff 앱. Linux(GNOME)용으로 만들어졌고 Windows 빌드도 공식 제공한다. 파일 비교 후 머지까지 할 수 있고 3-way merge도 가능. macOS는 지원하지 않는다.
+- [WinMerge](https://winmerge.org/): Windows용 오픈소스 diff/머지 앱. 파일과 폴더를 비교하고 머지할 수 있으며 3-way 비교도 지원한다. 텍스트뿐 아니라 이미지, CSV/TSV(표 형식) 비교도 가능하고, 7-Zip을 이용한 압축 파일 비교와 패치 파일 생성도 된다. 탐색기 우클릭 메뉴에 통합되며 Git 등의 외부 diff 도구로도 쓸 수 있다. Windows 네이티브 앱이라 GTK 기반인 Meld보다 빠르고 지원하는 기능이 많다.
 - ⭐[Everything](https://www.voidtools.com/ko-kr/): Windows용 파일 검색 유틸리티. 파일 100만 개 색인이 1분 정도면 끝나는 미친 성능을 자랑한다. ~~마소는대체뭐하냐~~ 설정에서 `탐색기에 우클릭 메뉴 추가` 체크하고 사용할 것. 검색 연산자도 제공하는데, 예를 들어 파일이나 디렉터리가 `A`이고 `B`라는 내용을 포함하는 파일을 찾으려면 `A content:B`라고 쓴다. 더 많은 내용은 [여기](https://www.voidtools.com/ko-kr/support/everything/search_syntax/ "Search Syntax") 참고.
 - [FFmpeg](https://ffmpeg.org/): CLI 방식의 동영상 변환/편집 도구. [니콜라스 유튜브 \| FFmpeg 소개 영상](https://www.youtube.com/watch?v=z2iodiQW0fg)
 - [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html): 설치된 컴퓨터의 하드웨어 스펙 조회 유틸리티. 칩셋, 캐시, 메인보드, 메모리, 그래픽카드의 모델명과 스펙이 표시됨.
 - [HWMonitor](https://www.cpuid.com/softwares/hwmonitor.html): 하드웨어 모니터링 유틸리티. 쿨링 팬 속도, 사용 전압, 온도 등을 실시간으로 보여 줌.
-- [OCCT](https://www.ocbase.com/download): 오버클럭 테스트용으로 사용하는 과부하 앱인데, 밴치마킹, 모니터링, 안정성 테스트, 시스템 정보 확인 등의 기능도 제공한다.
+- [OCCT](https://www.ocbase.com/download): 오버클럭 테스트용으로 사용하는 과부하 앱인데, 벤치마킹, 모니터링, 안정성 테스트, 시스템 정보 확인 등의 기능도 제공한다.
 - [한국표준과학연구원: 표준시각 맞추기](https://www.kriss.re.kr/menu.es?mid=a10305020000): 한국표준과학연구원에서 제공하는 현재 시간 및 세계 시간 확인/동기화 유틸리티. 설치형이고 앱 이름은 UTCk, 현재(🗓️ 2023-08-09) 버전은 3.1
 - [Revo Uninstaller](https://www.revouninstaller.com/): 앱을 삭제할 때 레지스트리 같은 일종의 찌꺼기(?)도 완전히 삭제해 준다는 언인스톨러. 상용인 Pro 버전이 따로 있음.
 - ⭐[구라제거기](https://teus.me): 악성 코드 제거 도구
@@ -788,9 +795,9 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Firefox](https://www.firefox.com/en-US/): 불여시 브라우저. 개발자용 불여시는 [여기로](https://www.firefox.com/en-US/channel/desktop/developer/). `about:config`에서 `browser.uidensity`를 1로 해볼 것
 - [DuckDuckGo browser](https://duckduckgo.com/app)
 - [Brave](https://brave.com/): 프라이버시와 성능에 중점을 둔 크로미움 기반 브라우저
-- [Ladybird](https://ladybird.org/): 다른 브라우저의 코드를 사용하지 않는 독립적인 웹 브라우저 겸 엔진. 2026년 여름 정식 출시 예정
+- [Ladybird](https://ladybird.org/): 다른 브라우저의 코드를 사용하지 않는 독립적인 웹 브라우저 겸 엔진. 아직(🗓️ 2026-12-03) 개발 중...
 - [Nyxt](https://nyxt.atlas.engineer/): 해커용 브라우저(?). 고급 사용자를 위한 브라우저로, 키보드 탐색, 점프 헤딩, 쉬운 탭 관리, 명령 퍼지 검색, 내장 REPL, 스마트 북마크 검색, 사용자 정의 가능한 자동 완성, 클립보드 기록, 트리 기반의 방문 페이지 기록 등의 기능을 제공한다고 함. 🗓️ 2026-08-24 기준 Windows는 아직 미지원.
-- [Chromium](https://www.chromium.org/): Google의 오픈 소스 웹 브라우저 프로젝트. Chrome의 기반 코드이며 요즘(🗓️ 2023-09-13) 점유율 높은 브라우저들은 대부분 Chromiun 코드베이스를 사용한다.
+- [Chromium](https://www.chromium.org/): Google의 오픈 소스 웹 브라우저 프로젝트. Chrome의 기반 코드이며 요즘(🗓️ 2023-09-13) 점유율 높은 브라우저들은 대부분 Chromium 코드베이스를 사용한다.
 
 ### Firefox 플러그인
 
@@ -821,7 +828,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Worldometer](https://www.worldometers.info): 전 세계의 각종 정보 실시간 카운터. 인구 증감, 남은 석유량 등
 - [statcounter](https://gs.statcounter.com): 전 세계 대상 브라우저, OS 점유율 등의 통계자료 조회 사이트
 - [A/B Testing Significance Calculator](https://neilpatel.com/ab-testing-calculator): A/B 테스트 통계적 유의성 계산기. 신뢰도를 계산해주는 사이트인가보다. [통계의 신뢰구간과 신뢰도](https://m.blog.naver.com/PostView.nhn?blogId=baboedition&logNo=220916281966&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
-- [built with: trends](https://trends.builtwith.com/): 웹/인터넷 기술 사용 트랜드와 통계 보기. 여기는 원래 특정 사이트가 뭘로 만들어진건지를 분석해주는 사이트임.
+- [built with: trends](https://trends.builtwith.com/): 웹/인터넷 기술 사용 트렌드와 통계 보기. 여기는 원래 특정 사이트가 뭘로 만들어진건지를 분석해주는 사이트임.
 
 
 ## 23. 문서 작성

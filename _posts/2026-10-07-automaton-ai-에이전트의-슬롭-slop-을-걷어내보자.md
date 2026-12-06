@@ -90,7 +90,7 @@ claude plugin install --scope user attention-span@attention-span
 
 방법은 두 가지인데, 하나는 채팅 세션에서 `/config`로 Output style을 선택하는 방법이다. 다만 이렇게 하면 해당 프로젝트만 설정된다.
 
-🚨 만약 전역으로 적용하고 싶으면 `~/.claude/settings.json`에 `outputStyle` 필드를 추가한다. 값은 `<플러그인>:<스타일>` 형식이고 대소문자를 구분한다. `Attention-kind`처럼 플러그인 이름을 빼거나 철자가 정확히 맞지 않으면 `Default`로 처리된다.
+🚨 만약 전역으로 적용하고 싶으면 `~/.claude/settings.json`에 `outputStyle` 필드를 추가한다. 값은 `<플러그인>:<스타일>` 형식이고 대소문자를 구분한다. 플러그인 이름인 `attention-span:`을 생략하거나 철자가 정확히 맞지 않으면 `Default`로 처리된다.
 
 ```json
 { 

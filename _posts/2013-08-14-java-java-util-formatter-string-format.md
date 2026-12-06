@@ -50,7 +50,7 @@ format( Locale locale, String format, Object... args )
 - `conversion`: 변환 문자
 
 ```java
-String.format("시작%4s끝", "값"); // "시작···값끝"
+String.format("시작%4s끝", "값"); // "시작...값끝"
 String.format("%% = %s", "percent sign."); // "% = percent sign."
 String.format("크기%,d, 파일%,d개, 폴더%,d", 1024, 3, 1); // "크기1,024, 파일3개, 폴더1"
 ```

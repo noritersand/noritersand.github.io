@@ -118,6 +118,25 @@ sudo apt full-upgrade
 ```
 
 
+## 🔀 WSL에서 Windows의 네트워크를 그대로 같이 쓰기
+
+기본적으로 WSL은 Windows 안의 별도 가상 컴퓨터로 취급된다. WSL은 자기만의 내부 IP를 받으며 Windows -> WSL 방향만 `localhost`로 자동 연결된다. WSL에서 `localhost`는 WSL 자신을 가리키므로 Windows에 띄운 서버로 연결되지 않는다. 그리고 WSL에서 Windows의 내부 IP로 연결하면 Windows 방화벽에 막히는 경우가 많다.
+
+Windows 11 22H2부터는 WSL을 미러 모드로 설정할 수 있다. 이 모드에서는 Windows의 네트워크 장치와 IP를 WSL에 그대로 비춰(mirror) 둘을 한 컴퓨터처럼 쓰게 되며, WSL에서 `localhost`로 Windows에 띄운 서버에 연결할 수 있다.
+
+`%UserProfile%\.wslconfig` 파일을 만들고 아래처럼 작성한다. 그리고 WSL을 재시작(`wsl --shutdown`)하면 적용된다:
+
+```
+[wsl2]
+networkingMode=mirrored
+```
+
+주의할 점:
+
+1. 포트를 같이 쓰기 때문에 Windows 호스트와 WSL이 같은 포트를 동시에 쓸 수 없다.
+2. WSL에서 `0.0.0.0`으로 띄운 서버는 방화벽이 허용하면 사내망의 다른 PC에서도 Windows IP로 접근할 수 있다. 루프백 IP(`127.0.0.1`)로 띄우면 해당 없다.
+
+
 ## 우분투 터미널 꾸미기: Zsh, Powerlevel10k, ls color
 
 [개발자를 위한 Windows 셋업 \| 니콜라스 유튜브](https://nomadcoders.co/windows-setup-for-developers/lectures/1833)

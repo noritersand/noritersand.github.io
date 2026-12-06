@@ -39,6 +39,11 @@ winget
 
 # winget list의 도움말 보기
 winget list -h
+```
+
+```powershell
+# 패키지 저장소 인덱스 정보 갱신
+winget source update
 
 # KEYWORD로 패키지 검색
 winget search KEYWORD
@@ -66,7 +71,9 @@ winget show PACKAGE
 
 # PACKAGE의 모든 릴리즈 버전 보기
 winget show --id PACKAGE --versions
+```
 
+```powershell
 # 설치된 패키지 목록을 출력. 버전 업그레이드가 가능한지도 표시됨
 winget list
 
@@ -102,7 +109,7 @@ winget upgrade --all --source winget
 WinGet은 Chocolatey와 다르게 공식 웹 카탈로그가 없다. <https://winget.run/>이 있는데, 공식이 아니라 서드파티라서 정확도가 좀...
 
 
-## Winget 자체 버전 업그레이드
+## WinGet 자체 버전 업그레이드
 
 ```powershell
 # winget 버전 확인
@@ -112,7 +119,7 @@ winget --version
 winget upgrade --id Microsoft.AppInstaller
 ```
 
-업그레이드 중 Winget이 자기 자신을 교체하는 과정에서 실패하는 경우가 가끔 있다. 그럴 땐 Microsoft Store에서 '앱 설치 관리자'를 업데이트하거나 `Install-Module Microsoft.WinGet.Client -Force && Repair-WinGetPackageManager -Latest`를 실행하면 됨.
+업그레이드 중 WinGet이 자기 자신을 교체하는 과정에서 실패하는 경우가 가끔 있다. 그럴 땐 Microsoft Store에서 '앱 설치 관리자'를 업데이트하거나 `Install-Module Microsoft.WinGet.Client -Force && Repair-WinGetPackageManager -Latest`를 실행하면 됨.
 
 
 ## WinGet 패키지 등록

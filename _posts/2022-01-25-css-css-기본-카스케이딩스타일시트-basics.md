@@ -130,6 +130,68 @@ table tr td {
 그런데 이걸로 해결하는 것은 좋지 않은 습관이니 자중하라고...
 
 
+## 중첩 Nesting
+
+- [Using CSS nesting - CSS \| MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using)
+- [CSS nesting and specificity - CSS \| MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Nesting_and_specificity)
+
+스타일 규칙 안에 다른 규칙을 중첩해서 쓰는 기능. Sass 같은 전처리기와 달리 빌드 단계 없이 브라우저가 직접 해석한다.
+
+```css
+.card {
+  padding: 16px;
+
+  h2 {                  /* .card h2 */
+    font-size: 20px;
+  }
+
+  > p {                 /* .card > p */
+    margin: 0;
+  }
+
+  &:hover {             /* .card:hover */
+    background: #f5f5f5;
+  }
+
+  &.featured {          /* .card.featured */
+    border: 2px solid gold;
+  }
+
+  .dark-theme & {       /* .dark-theme .card */
+    color: white;
+  }
+
+  @media (min-width: 768px) {  /* 화면 너비 768px 이상일 때의 .card */
+    padding: 24px;
+  }
+}
+```
+
+### & 중첩 셀렉터
+
+`&`는 바깥(부모) 규칙의 셀렉터를 가리킨다. `&`를 생략하면 브라우저가 부모 셀렉터와 중첩 셀렉터 사이에 공백을 넣어 자손 셀렉터로 해석한다. 그래서 다음 경우엔 `&`를 써야 한다.
+
+- 의사 클래스, 의사 요소를 붙일 때: `&:hover`, `&::before`
+- 복합 셀렉터(compound selector)를 만들 때: `&.featured`는 `.card.featured`지만, `.featured`만 쓰면 `.card .featured`가 된다.
+- 부모 셀렉터를 뒤에 둘 때: `.dark-theme &`는 `.dark-theme .card`
+
+`>`, `+`, `~` 같은 결합자(combinator)로 시작하는 셀렉터는 `&` 없이 써도 된다.
+
+### ⚠️ 주의할 점
+
+- Sass처럼 문자열을 이어 붙일 수 없다. BEM에서 흔히 쓰는 `&__title`, `&--active`는 `&` 뒤에 타입 셀렉터가 붙은 것으로 해석되어 무효가 되고, 그 규칙 블록 전체가 무시된다.
+- 타입 셀렉터와 붙여 쓸 때는 타입 셀렉터가 앞에 와야 한다. `h2&`는 되지만 `&h2`는 무효다.
+- `&`의 명시도는 `:is()`처럼 부모 셀렉터 목록 중 가장 높은 값으로 계산된다. 예를 들어 부모가 `#a, b`이면 `& i`의 명시도는 `b i`에 해당하는 엘리먼트에서도 `1-0-1`이다. Sass는 `#a i, b i`로 펼쳐서 셀렉터마다 따로 계산하므로, Sass 코드를 그대로 옮기면 우선순위가 달라질 수 있다.
+- 중첩 규칙 하나가 무효면 그 규칙만 무시된다. 부모 규칙과 앞뒤의 다른 규칙은 영향을 받지 않는다.
+- 선언은 작성한 순서대로 적용된다. 중첩 규칙 뒤에 쓴 선언도 마찬가지다(Nested declarations rule). 다만 이를 지원하지 않는(`CSSNestedDeclarations` 미지원) 옛 브라우저는 순서를 다르게 해석할 수 있으니, 선언은 중첩 규칙보다 앞에 두는 편이 안전하다.
+
+### 브라우저 지원
+
+Chrome/Edge 120, Firefox 117, Safari 17.2부터 지원한다. 2023-12-11에 Baseline(주요 최신 브라우저 모두 지원)이 됐고 2026-06-11부터 Baseline Widely available(널리 사용 가능)이다.
+
+Chrome 112~119, Safari 16.5~17.1도 중첩을 지원하지만, 타입 셀렉터로 시작하는 중첩 규칙(`h2 { }`)은 쓸 수 없다. 이 버전까지 고려하면 `& h2 { }`처럼 `&`를 붙여 쓴다.
+
+
 ## 레이아웃 모드
 
 레이아웃 모드란 CSS에서 박스 모델의 크기와 위치를 계산하여 화면에 배치하는 레이아웃 알고리즘을 말한다. 크게 다섯가지가 있다.

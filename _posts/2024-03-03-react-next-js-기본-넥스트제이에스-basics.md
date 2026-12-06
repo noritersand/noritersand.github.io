@@ -127,7 +127,7 @@ URL `/A/B`의 페이지를 보여줄 때는 `src/app/A/B/page.tsx`의 내용을 
 
 // 14 이전
 type Params = { slug: string }
- 
+
 export default function Layout({
   children,
   params,
@@ -137,10 +137,10 @@ export default function Layout({
 }) {
   const { slug } = params
 }
- 
+
 // 15
 type Params = Promise<{ slug: string }>
- 
+
 export default async function Layout({
   children,
   params,
@@ -205,7 +205,7 @@ export default async function Layout({
 const nextConfig = {
   /* config options here */
 }
- 
+
 module.exports = nextConfig
 ```
 
@@ -219,18 +219,18 @@ ECMAScript의 모듈 시스템이 필요하면 파일 확장자를 `.mjs` 혹은
 const nextConfig = {
   /* config options here */
 }
- 
+
 export default nextConfig
 ```
 
 ```ts
 // .ts
 import type { NextConfig } from 'next'
- 
+
 const nextConfig: NextConfig = {
   /* config options here */
 }
- 
+
 export default nextConfig
 ```
 
@@ -574,18 +574,18 @@ async function getData() {
   const res = await fetch('https://api.example.com/...')
   // The return value is *not* serialized
   // You can return Date, Map, Set, etc.
- 
+
   if (!res.ok) {
     // This will activate the closest `error.js` Error Boundary
     throw new Error('Failed to fetch data')
   }
- 
+
   return res.json()
 }
- 
+
 export default async function Page() {
   const data = await getData()
- 
+
   return <main></main>
 }
 ```
@@ -596,11 +596,11 @@ export default async function Page() {
 // 코드 출처: https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props
 
 import type { InferGetServerSidePropsType, GetServerSideProps } from 'next'
- 
+
 type Data = {
   message: string
 }
- 
+
 export const getServerSideProps = (async () => {
   // Fetch data from external API
   const res = await fetch('https://example.com/api/data')
@@ -608,7 +608,7 @@ export const getServerSideProps = (async () => {
   // Pass data to the page via props
   return { props: { data } }
 }) satisfies GetServerSideProps<{ data: Data }>
- 
+
 export default function Page({
   data,
 }: InferGetServerSidePropsType<typeof getServerSideProps>) {
@@ -645,14 +645,14 @@ export async function POST(request: Request) {
 ```ts
 // Next.js 14 이전
 type Params = { slug: string }
- 
+
 export async function GET(request: Request, {params}: { params: Params }) {
   const { slug } = params
 }
- 
+
 // Next.js 15
 type Params = Promise<{ slug: string }>
- 
+
 export async function GET(request: Request, {params}: { params: Params }) {
   const { slug } = await params
 }
@@ -736,12 +736,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
 ```jsx
 'use client'
- 
+
 import { useRouter } from 'next/navigation'
- 
+
 export default function Page() {
   const router = useRouter()
- 
+
   return (
     <button type="button" onClick={() => router.push('/dashboard')}>
       Dashboard
@@ -756,9 +756,9 @@ export default function Page() {
 
 ```jsx
 'use client'
- 
+
 import { usePathname } from 'next/navigation'
- 
+
 export default function ExampleClientComponent() {
   const pathname = usePathname()
   return <p>Current pathname: {pathname}</p>
@@ -773,14 +773,14 @@ export default function ExampleClientComponent() {
 // 코드 출처: https://nextjs.org/docs/app/api-reference/functions/use-search-params
 
 'use client'
- 
+
 import { useSearchParams } from 'next/navigation'
- 
+
 export default function SearchBar() {
   const searchParams = useSearchParams()
- 
+
   const search = searchParams.get('search')
- 
+
   // URL -> `/dashboard?search=my-project`
   // `search` -> 'my-project'
   return <>Search: {search}</>
@@ -834,14 +834,14 @@ export default function QrCodePage() {
 
 ```tsx
 'use client'
- 
+
 import { useSearchParams } from 'next/navigation'
- 
+
 export default function SearchBar() {
   const searchParams = useSearchParams()
 
   // ... 
- 
+
   return <>Search: {search}</>
 }
 ```
@@ -867,17 +867,17 @@ export default function Page() {
 
 ```tsx
 'use client'
- 
+
 import { useParams } from 'next/navigation'
- 
+
 export default function ExampleClientComponent() {
   const params = useParams<{ tag: string; item: string }>()
- 
+
   // Route -> /shop/[tag]/[item]
   // URL -> /shop/shoes/nike-air-max-97
   // `params` -> { tag: 'shoes', item: 'nike-air-max-97' }
   console.log(params)
- 
+
   return <></>
 }
 ```
