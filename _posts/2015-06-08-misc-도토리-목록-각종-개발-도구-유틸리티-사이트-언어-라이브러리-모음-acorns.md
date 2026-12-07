@@ -68,12 +68,6 @@ tags:
 
 ## 3. 개발 도구
 
-### 미분류
-
-- [Bazel](https://bazel.build/): 멀티 언어 빌드 도구. Maven, Gradle, Webpack 등과 달리 다양한 언어(Java, C++, Python 등)를 하나의 시스템에서 통합 빌드할 수 있다는 점이 특징이다.
-- [JRebel](https://www.jrebel.com/products/jrebel): Java 애플리케이션을 재시작하지 않고 클래스 변경 사항을 실행 중인 JVM에 즉시 반영해 개발 생산성을 높여주는 HotSwap 도구. 애플리케이션 서버를 재기동하는 시간을 줄여 코드 수정과 테스트를 빠르게 반복할 수 있다. 💰 유료다. Java IDE의 제한적인 HotSwap보다 더 다양한 변경 사항을 실행 중인 애플리케이션에 반영할 수 있고, XML 등의 설정 파일 변경도 즉시 적용할 수 있어 편리하지만 돈을 주고 쓸 정도인지는... 🤔
-- ✨[REA](https://rea.tools/): 코딩 에이전트를 위한 리버스 엔지니어링 도구. 소스 코드가 없는 실행 파일, JavaScript/Electron 앱, Android APK, 웹사이트 등을 분석해준다. MCP를 통해 Codex, Claude Code 등의 코딩 에이전트와 연동하거나, 분석 결과를 바탕으로 기능을 설명하거나 재구현하는 데 활용할 수 있다. 독립적인 CLI도 지원해 터미널에서 직접 분석하거나 스크립트로 자동화하는 것도 가능하다.
-
 ### 코드 에디터, IDE
 
 - ⭐[Sublime Text](https://www.sublimetext.com/blog/articles/sublime-text-4): Windows 기본 노트패드를 완벽히 대체 가능한 앱. 빠르고 가볍고 멀티 캐럿을 지원한다. 무료 버전은 가끔 저장할 때 팝업이 뜬다.
@@ -110,6 +104,14 @@ tags:
 - ⭐[uv](https://docs.astral.sh/uv/): `pip`, `virtualenv`, `pip-tools`를 기능을 하나로 통합한 패키지 및 가상 환경 관리 도구. Rust 기반이고 실행속도가 매우 빠르다.
 - [NVM(Node Version Manager)](https://docs.nvm-windows.com/install/installers): Node.js의 설치/버전 관리 도구. 여러 버전의 Node.js를 설치하고 지금 사용하려는 버전으로 손쉽게 전환할 수 있게 해준다. 통칭 nvm
 - [SDKMAN](https://sdkman.io/): nvm처럼 여러 버전의 SDK를 설치하고 특정 버전으로 전환하는 기능을 제공하는 SDK 관리 도구다. 지원하는 SDK로 Java, Scala, Groovy, Kotlin, Ceylon, Gradle, Maven 등이 있다. 단점으로, SDKMAN을 실행하려면 bash 환경이 필요하기 때문에 WSL이 아니면 **Windows에서는 쓸 수 없음**.
+
+### 빌드 도구
+
+- [Bazel](https://bazel.build/): 멀티 언어 빌드 도구. Maven, Gradle, Webpack 등과 달리 다양한 언어(Java, C++, Python 등)를 하나의 시스템에서 통합 빌드할 수 있다는 점이 특징이다.
+
+### Java 개발 도구
+
+- [JRebel](https://www.jrebel.com/products/jrebel): Java 애플리케이션을 재시작하지 않고 클래스 변경 사항을 실행 중인 JVM에 즉시 반영해 개발 생산성을 높여주는 HotSwap 도구. 애플리케이션 서버를 재기동하는 시간을 줄여 코드 수정과 테스트를 빠르게 반복할 수 있다. 💰 유료다. Java IDE의 제한적인 HotSwap보다 더 다양한 변경 사항을 실행 중인 애플리케이션에 반영할 수 있고, XML 등의 설정 파일 변경도 즉시 적용할 수 있어 편리하지만 돈을 주고 쓸 정도인지는... 🤔
 
 ### JSON
 
@@ -297,7 +299,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Apache HTTP Server](https://www.apachelounge.com/download): the 웹 서버. 검색으론 다운로드 링크 찾기 힘듬.
 - [nginx](https://nginx.org/): the 웹 서버
 - ✨[copyparty](https://github.com/9001/copyparty): Python만 있으면 실행 가능한 파일 서버. 의존하는 라이브러리는 하나도 없으면서, HTTP, 웹 브라우저 접속, WebDAV, FTP, TFTP, SMB/CIFS, zeroconf, 미디어 인덱싱, 검색, 썸네일 생성, 압축 다운로드까지 뭐 안되는 게 없다. 업/다운로드는 조각별 해시와 병렬 연결 기반으로 작동한다.
-- [Samba](https://www.samba.org/): Linux/Unix 계열 OS에서 Windows 파일 공유 프로토콜(SMB)을 쓸 수 있게 해주는 오픈소스 서버. 서버에 설치하면 Windows 탐색기에서 `\\서버주소\공유폴더`로 바로 접속할 수 있고, 프린터 공유도 된다. 시놀로지 같은 NAS의 Windows 파일 공유도 Samba 기반이다. Windows Server 없이 Active Directory 도메인 컨트롤러 역할도 할 수 있다.
+- [Samba](https://www.samba.org/): Linux/Unix 계열 OS에서 Windows 파일 공유 프로토콜(SMB, Server Message Block)을 쓸 수 있게 해주는 오픈소스 서버. 서버에 설치하면 Windows 탐색기에서 `\\서버주소\공유폴더`로 바로 접속할 수 있고, 프린터 공유도 된다. Synology 같은 NAS의 Windows 파일 공유도 Samba 기반이다. Windows Server 없이 Active Directory 도메인 컨트롤러 역할도 할 수 있다.
 
 ### CDN
 
@@ -668,10 +670,11 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 #### 코드/프로젝트 분석
 
-- ⭐[Repomix](https://repomix.com/): 코드베이스를 분석해서 XML이나 마크다운 파일 하나로 묶어주는 Node.js 패키지로, AI가 읽기 좋은 구조로 만들어준다. 에이전트를 쓰지 않거나, 비공개 저장소일 때 유용하다. 웹 버전도 제공한다. `.gitignore` 설정이 있으면 알아서 제외해준다. 로컬에서도 사용할 수 있는데, AI한테 요약 파일 만들어줄거면 마크다운보다 XML이 좋다. AI 토큰 아끼고 싶으면 이런 옵션들 쓰면 되는데: `repomix  --remove-empty-lines --remove-comments --no-file-summary --compress --include 포함하길원하는파일을앤트패턴으로`, 압축 옵션인 `--compress`는 Java 어노테이션도 지워버리니 주의해서 사용해야 함. `repomix.config.json`로 구체적인 설정을 추가하거나 `.repomixignore`로 무시할 파일을 지정할 수 있다. 자세한 내용은 [도움말](https://repomix.com/guide/configuration "Configuration | Repomix") 참고.
+- ⭐[Repomix](https://repomix.com/): 코드베이스를 분석해서 XML이나 마크다운 파일 하나로 묶어주는 Node.js 패키지로, AI가 읽기 좋은 구조로 만들어준다. 에이전트를 쓰지 않거나, 비공개 저장소일 때 유용하다. 웹 버전도 제공한다. `.gitignore` 설정이 있으면 알아서 제외해준다. 로컬에서도 사용할 수 있는데, AI한테 요약 파일 만들어줄거면 마크다운보다 XML이 좋다. AI 토큰 아끼고 싶으면 이런 옵션들 쓰면 되는데: `repomix  --remove-empty-lines --remove-comments --no-file-summary --compress --include 포함하길원하는파일을앤트패턴으로`, 압축 옵션인 `--compress`는 Java 어노테이션도 지워버리니 주의해서 사용해야 함. `repomix.config.json`로 구체적인 설정을 추가하거나 `.repomixignore`로 무시할 파일을 지정할 수 있다.
 - [Design Extractor](https://www.design-extractor.com/): 웹사이트 디자인 파쿠리 서비스. URL을 입력하면 색상 팔레트, 타이포그래피, 여백, CSS 변수, Tailwind 토큰, shadcn/ui 테마 등을 분석해 `DESIGN.md` 문서로 정리해준다.
 - [designlang](https://www.designlang.app/): 웹사이트 디자인 파쿠리 서비스 2. 로컬 설치형 CLI 툴이고 🎁 오픈 소스다.
 - [getdesign.md](https://getdesign.md/): AI 코딩 에이전트에 적용할 디자인 시스템 라이브러리. 유명 브랜드의 색상같은 주요 스타일과 타이포그래피, 컴포넌트 명세 등을 마크다운 파일로 정리해 제공한다. 💰 일부 브랜드와 심화 기능은 유료다. ℹ️Figma에서 동일한 기능을 무료로 제공한다는 정보가 있음.
+- ✨[REA](https://rea.tools/): 코딩 에이전트에 리버스 엔지니어링 도구를 붙여주는 오픈 소스 MCP 서버. 에이전트 자체가 아니라, 설치하면 MCP 연결과 조사용 스킬이 함께 등록되고 Codex, Claude Code 같은 에이전트가 이를 호출해 소스 코드가 없는 실행 파일, JavaScript/Electron 앱, Android APK, .NET 어셈블리, 웹사이트 등을 분석한 뒤 기능을 설명하거나 재구현한다. 네이티브 바이너리를 깊이 분석하려면 Hopper, Ghidra, IDA 중 하나가 따로 필요하다. 같은 분석을 CLI로도 실행할 수 있다.
 
 #### 웹 데이터 수집/정제
 

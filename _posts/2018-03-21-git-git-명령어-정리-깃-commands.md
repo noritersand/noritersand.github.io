@@ -479,6 +479,8 @@ git check-ignore [<options>] --stdin
 git check-ignore -v .env
 ```
 
+이 명령을 쳤을 때 아무것도 안 나오면 무시 규칙에 걸리지 않는 경로나 파일이라는 뜻이다.
+
 
 ## git cherry-pick
 
