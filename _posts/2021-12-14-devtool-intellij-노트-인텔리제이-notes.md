@@ -254,6 +254,7 @@ Artifacts는 모듈의 컴파일된 결과물(클래스 파일, 리소스 등)�
   - String 리터럴을 더하기 연산자로 자르기
 - ⭐InputSequence: 멀티 캐럿 지원하는 자동 순번 입력기. 
   - <kbd>alt + shift + f12</kbd>: 기본 단축키
+- ⭐[Copy Path Helper](https://plugins.jetbrains.com/plugin/10304-copy-path-helper): 파일이나 디렉터리 경로 복사를 원하는 방식으로 하게 해주는 플러그인(귀찮아서 기본값으로 쓰고 있지만)
 
 
 ## 기본 단축키
