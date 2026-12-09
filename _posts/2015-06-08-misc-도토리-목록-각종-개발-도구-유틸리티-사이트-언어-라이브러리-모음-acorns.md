@@ -622,7 +622,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 #### ADE (Agentic Development Environment)
 
 - ✨[Orca](https://www.onorca.dev/): 여러 AI 코딩 에이전트의 CLI를 실행/관리하는 오픈 소스 ADE. 여러 에이전트를 각각 독립된 Git worktree에서 병렬로 실행하고, 작업 상태와 코드 diff 등을 한곳에서 관리할 수 있다. ⚠️ 에이전트들을 대신 오케스트레이션하거나, 사용량 소진을 감지하고 자동 전환하는 에이전트 라우터는 아니다. 그리고 Orca 자체는 GUI 툴이지만 에이전트는 CLI로 실행하기 때문에 CLI에 익숙하지 않으면 영 그렇다.
-- [Google Antigravity](https://antigravity.google/): Google의 에이전트 중심 개발 플랫폼. CLI와 IDE가 합쳐진 환경에서 여러 에이전트가 동시에 에디터, 터미널, 브라우저를 직접 조작하며 코드 작성부터 빌드, 테스트까지 알아서 처리한다. Orca와 달리 외부 코딩 에이전트를 연결해 관리하기보다는 Google의 에이전트와 Gemini 모델을 중심으로 개발 환경을 구성한다.
+- [Google Antigravity](https://antigravity.google/): Google의 에이전틱 개발 플랫폼. 여러 로컬 에이전트를 병렬로 관리하는 데스크톱 앱(웹 앱도 있음)을 중심으로 CLI, 에이전틱 IDE, IDE 확장 프로그램, Python SDK를 함께 제공한다. 에이전트가 백그라운드에서 서브에이전트를 띄우고 브라우저를 직접 조작하며, 예약 작업으로 반복 작업을 자동화한다. Orca와 달리 외부 코딩 에이전트를 연결해 관리하기보다는 Gemini 모델 중심의 자체 에이전트를 쓴다. 💰 무료 플랜은 매주 갱신되는 기본 할당량과 일부 Gemini 모델만 제공한다. Google AI Pro/Ultra 구독 시 할당량이 늘고 상위 Gemini 모델과 Claude 모델을 쓸 수 있으며, 조직은 Google Cloud(Gemini Enterprise)로 이용한다. (🗓️ 2026-12-09 기준)
 
 #### 에이전트 오케스트레이션
 
@@ -812,7 +812,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 ### Chrome 플러그인
 
-- Go Back With Backspace
+- [Backspace to go Back](https://chromewebstore.google.com/detail/backspace-to-go-back/nlffgllnjjkheddehpolbanogdeaogbc)
 - Mate Translate
 - Chrome Remote Desktop
 
@@ -823,7 +823,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - Page Ruler
 - OpenWAX
 - Wappalyzer
-- Authenticator(인증 도구)
+- Authenticator(QR 인증 툴)
 
 
 ## 22. 통계, 분석
