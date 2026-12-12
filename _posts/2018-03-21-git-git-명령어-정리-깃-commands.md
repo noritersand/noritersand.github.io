@@ -2198,7 +2198,7 @@ git tag -ln
 git tag TAG_NAME
 ```
 
-#### lightweight 태그 만들기
+#### Lightweight 태그 만들기
 
 특정 커밋지점의 포인터를 생성(책갈피와 비슷한 개념)
 
@@ -2206,7 +2206,7 @@ git tag TAG_NAME
 git tag 2.1.0  # 현재 브랜치의 마지막 커밋에 2.1.0 태그 생성
 ```
 
-#### annotated 태그 만들기
+#### Annotated 태그 만들기
 
 이름, 이메일, 날짜, 메시지를 저장하는 태그를 생성함
 

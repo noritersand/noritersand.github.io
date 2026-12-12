@@ -418,7 +418,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - ✨[Go](https://golang.org): 한 때 세계에서 가장 돈을 많이 버는 프로그래밍 언어로 집계되기도 한 개발 속도와 실행 속도 둘 다 빠른 획기적인 언어라고 함. 언어 자체가 경량이라 늘 쓰던것만 쓴다는 소소한 단점이 있지만, 그만큼 빠르고 쉽게 익힐 수 있다. 간단한 API 서버나 백엔드 애플리케이션 개발에 적합하다.
 - [Dart](https://dart.dev/): Google이 멀티 플랫폼 작동을 목적으로 만든 언어. 문법은 C와 비슷. Java처럼 DVM(Dart VM) 상에서 작동하거나 네이티브 컴파일을 따로 한다.
 - ⭐[TypeScript](https://www.typescriptlang.org/): JavaScript의 슈퍼셋(superset)으로, 이름처럼 정적 데이터 타입이 추가되어 컴파일 에러 검출이 가능한 게 대표적인 특징이다. 컴파일 타임이 존재하며 JavaScript 코드로 변환된다.
-- [Mojo](https://www.modular.com/mojo): Python 문법을 바탕으로 만든 언어. Python의 느린 속도를 개선하고 저수준의 제어가 가능한 것이 특징. Python 코드를 그대로 실행할 만큼 완전히 호환되지는 않고, Python 모듈을 불러와 함께 쓰는 방식이다.
+- [Mojo](https://mojolang.org/): Swift와 LLVM을 만든 Chris Lattner가 세운 Modular에서 개발한 언어로, Python 문법을 바탕으로 하면서 C 수준의 성능과 저수준 제어를 내세운다. GPU와 AI 가속기용 코드를 작성하는 시스템 언어를 지향한다. Python 코드를 그대로 실행할 만큼 호환되지는 않고 Python 모듈을 불러와 함께 쓰는 방식이다. 2026년 7월 Qualcomm이 Modular를 인수했고, 같은 해 8월 소스 호환성을 보장하는 1.0이 나온 뒤 컴파일러까지 Apache 2.0으로 전부 공개되었다(🗓️ 2026-12-11 기준 최신 v1.2.0).
 - [Jsonnet](https://jsonnet.org/): 환경 설정용 언어(A configuration language). 오직 JSON 데이터를 만들기 위한 언어로, 기존 JSON에선 불가능하던 변수 참조, 조건 분기, 함수, import 등의 기능을 사용할 수 있다.
 
 ### 언어 변환 및 분석
@@ -430,8 +430,8 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 ## 11. 런타임 환경 Runtime Environments
 
 - [Node.js](https://nodejs.org/): 서버 사이드 JavaScript 런타임
-- [Deno](https://deno.land/): Node.js 개발자가 만든 JavaScript와 Rust기반의 JavaScript/TypeScript 용 런타임. Node.js 개선 버전이라고 보면 됨.
-- [Bun](https://bun.sh/): Node.js보다 최적화된 성능, 더 나은 메모리 관리 등이 목표인 서버 사이드 JavaScript 런타임. 다른 런타임보다 빠르다고 주장한다.
+- [Deno](https://deno.com/): Node.js를 만든 Ryan Dahl이 2018년에 공개한 JavaScript/TypeScript 런타임이다. Rust와 V8로 만들었고, 파일과 네트워크 접근을 기본으로 막는 보안 모델, TypeScript 바로 실행, 포매터와 테스트 러너 같은 도구 내장이 특징이다. 2024년 Deno 2부터 npm 패키지도 쓸 수 있다. ⚠️ 2026년 10월 팀 전체가 Cloudflare에 합류하면서, 런타임은 1년간 유지보수만 한 뒤 개발을 종료한다고 발표했다(🗓️ 2026-12-11).
+- [Bun](https://bun.com/): Jarred Sumner가 만든 JavaScript/TypeScript 런타임으로, Node.js보다 빠른 속도를 내세운다. 엔진은 Safari의 JavaScriptCore를 쓰고, 패키지 매니저, 번들러, 테스트 러너를 하나로 묶었으며 Node.js 대체제를 지향한다. 2025년 12월 Anthropic에 인수되어 Claude Code를 받치는 인프라가 되었고, 원래 Zig로 작성했지만 2026년 8월 1.4 버전에서 Rust로 다시 작성했다(🗓️ 2026-12-11).
 
 
 ## 12. 크로스 플랫폼 개발
@@ -471,7 +471,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - [Awesome list of free CSS Generator - DEV Community](https://dev.to/jon_snow789/awesome-list-of-free-css-generator-293k): CSS 코드 생성기 모음
 - [component.gallery](https://component.gallery/): CSS 프레임워크와 디자인 시스템 같은 것을 모아놓은 사이트
-- ✨[Figma](https://www.figma.com): 유우우우명한 UI 디자인 툴. 💰 기본은 무료고 비공개 프로젝트를 여러 명에게 공유할 땐 유료
+- ✨[Figma](https://www.figma.com): UI 디자인 툴. 💰 기본은 무료고 비공개 프로젝트를 여러 명에게 공유할 땐 유료
 - [Fluent Icons](https://fluenticons.co/): 마소의 오픈 소스 아이콘(Fluent UI System Icons)을 검색해서 받을 수 있는 사이트. 사이트 자체는 마소가 만든건 아님. SVG 혹은 PNG로 받을 수 있다.
 - [Framer](https://www.framer.com/): 노코드 웹사이트 빌더. 코드 없이 웹사이트 만드는 게 주요 기능인데, 최소 기능 제품(MVP)이나 개념 증명(POC)에 활용하기 좋다. 제품의 마케팅이나 소개 페이지, 간단한 포트폴리오 등을 빠르게 만드는 데도 좋다.
 - [loading.io](https://loading.io/): 로딩 이미지, 패턴, 텍스트 등을 받을 수 있는 사이트. 무료버전인 경우 색 정도밖에 못바꿈.
