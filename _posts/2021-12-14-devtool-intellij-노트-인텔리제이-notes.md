@@ -296,7 +296,7 @@ Artifacts는 모듈의 컴파일된 결과물(클래스 파일, 리소스 등)�
 ### 윈도우 관련
 
 - <kbd>alt + 1</kbd>: Project 윈도우로 포커싱
-- <kbd>alt + 2</kbd>: Bookmarks 윈도우로 포커싱
+- <kbd>alt + 2</kbd>: ~~Bookmarks 윈도우로 포커싱~~ 2026년에 Agent Sessions 윈도우로 변경됨.
 - <kbd>alt + 3</kbd>: Find 윈도우로 포커싱
 - <kbd>alt + 4</kbd>: Run 윈도우로 포커싱
 - <kbd>alt + 5</kbd>: Debug 윈도우로 포커싱
