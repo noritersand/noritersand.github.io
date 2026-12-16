@@ -1470,7 +1470,9 @@ git merge-base dev stage
 
 ## git mv
 
-파일 이동 혹은 파일명 변경
+파일 이동 혹은 파일명 변경. 
+
+⚠️ Windows 환경에서 파일명의 대소문자를 변경할 때 가급적 이 명령을 통해 하는 것이 좋다.
 
 ```bash
 git mv FILE_FROM FILE_TO

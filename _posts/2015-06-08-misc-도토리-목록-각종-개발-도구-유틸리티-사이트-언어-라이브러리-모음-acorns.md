@@ -25,6 +25,7 @@ tags:
 - ✨: 아직 안써봤지만 좋아보이는 것
 - 🧪: 누군가의 사이드 프로젝트라서 언제 사라질 지 모름
 - 🚧: 더 이상 관리되지 않는 서비스나 라이브러리 (소스 코드 저장소가 archived나 deprecated 상태라거나...)
+- 👎: 써봤는데 별로인 것
 
 
 ## 1. 문서, 메뉴얼, 참고 자료
@@ -72,11 +73,12 @@ tags:
 
 - ⭐[Sublime Text](https://www.sublimetext.com/blog/articles/sublime-text-4): Windows 기본 노트패드를 완벽히 대체 가능한 앱. 빠르고 가볍고 멀티 캐럿을 지원한다. 무료 버전은 가끔 저장할 때 팝업이 뜬다.
 - [Notepad++](https://notepad-plus-plus.org): 좀 오래됐지만 가볍게 쓰기 좋음. 서브라임으로 열었을 때 앱이 멈춰버릴 정도로 큰 파일도 노트패드++ 에선 잘 열린다.
+- ⭐[Notepad4](https://github.com/zufuliu/notepad4): Notepad2를 현대 C++로 다시 작성한 Windows용 경량 텍스트 에디터. Scintilla 기반으로 다양한 언어의 문법 강조, 코드 접기, 자동 완성을 지원한다. 폴더를 트리로 여는 기능은 없지만, 전용 파일 탐색기인 matepath가 내장되어있다. (단축키: `ctrl + m`)
 - ⭐[Visual Studio Code](https://code.visualstudio.com)
-- [Obsidian](https://obsidian.md/): 신개념 텍스트 에디터. 마크다운과 다이어그램을 기본으로 지원하고, 노트끼리 링크로 연결할 수 있다. 작성된 노트 기반으로 자동 생성되는 마인드맵 기능이 있다. 💰 작성한 파일의 클라우드 동기화 기능(Obsidian Sync)은 유료다. 커뮤니티가 활발하긴한데 잔버그가 많다.
+- 👎[Obsidian](https://obsidian.md/): 신개념 텍스트 에디터. 마크다운과 다이어그램을 기본으로 지원하고, 노트끼리 링크로 연결할 수 있다. 작성된 노트 기반으로 자동 생성되는 마인드맵 기능이 있다. 💰 작성한 파일의 클라우드 동기화 기능(Obsidian Sync)은 유료다. 커뮤니티가 활발하긴한데 잔버그가 많다.
 - [Zed](https://zed.dev/): 고성능, 경량, 실시간 협업 기능이 특징인 텍스트 에디터.
-- ⭐[IntelliJ](http://www.jetbrains.com/idea/download/index.html): Java 한정 최강. 단점은 💰 유료
-- ⭐[WebStorm](http://www.jetbrains.com/webstorm/download/index.html): JS/TS 웹 개발에 최적화된 IDE. 원래는 유료였다가 2024년 10월부터 비상업적 용도에 한해 무료로 풀림. 상업적 용도는 💰 유료
+- [IntelliJ](http://www.jetbrains.com/idea/download/index.html): Java 한정 최강. 단점은 💰 유료
+- [WebStorm](http://www.jetbrains.com/webstorm/download/index.html): JS/TS 웹 개발에 최적화된 IDE. 원래는 유료였다가 2024년 10월부터 비상업적 용도에 한해 무료로 풀림. 상업적 용도는 💰 유료
 
 ### 온라인 코드 에디터, 스니펫
 
@@ -512,7 +514,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - ⭐[Sublime Merge](https://www.sublimemerge.com): Git GUI 클라이언트. 속도가 CLI 수준으로 빠르고 키보드 단축키 지원이 훌륭한 편. 커밋 그래프도 나쁘지 않다. 평가 기간 제한을 강제하지 않아 무료로 계속 쓸 수는 있지만 공식적으로는 평가판이다. 💰 다크 테마와 커스텀 테마 선택은 라이선스 구매가 필요하다. (3년 업데이트가 포함된 영구 라이선스)
 - ⭐[Fork](https://fork.dev): Git GUI 클라이언트. 가볍고 그래프가 보기 좋은게 특징. 💰 유료 앱이며 무료 평가판을 제공한다.
-- ⭐[lazygit](https://github.com/jesseduffield/lazygit): Go로 만든 Git TUI(Terminal UI) 앱. 커밋 그래프와 interactive rebase를 지원하며, 줄 단위 스테이징, 체리픽, 이전 커밋 amend, worktree, undo 같은 작업을 단축키로 처리할 수 있다. Windows/macOS/Linux를 모두 지원하고, 릴리즈도 거의 매달 나올 만큼 활발함.
+- ⭐[Lazygit](https://github.com/jesseduffield/lazygit): Go로 만든 Git TUI(Terminal UI) 앱. 커밋 그래프와 interactive rebase를 지원하며, 줄 단위 스테이징, 체리픽, 이전 커밋 amend, worktree, undo 같은 작업을 단축키로 처리할 수 있다. Windows/macOS/Linux를 모두 지원하고, 릴리즈도 거의 매달 나올 만큼 활발함.
 - [gitui](https://github.com/gitui-org/gitui): 레트로 갬성 Mdir 스타일의 TUI 앱. Rust로 만들었고 비동기 git API 덕분에 대형 저장소에서도 처리 속도가 빠르며 메모리를 적게 쓴다. Windows/macOS/Linux 모두 지원함.
 - [GitKraken](https://www.gitkraken.com): Git GUI 클라이언트. 편의성은 탑이지만 💰 사설 서버나 비공개 저장소는 유료버전만 가능한 게 단점.
 - [SourceGit](https://github.com/sourcegit-scm/sourcegit): 오픈소스 Git GUI 클라이언트. Windows/macOS/Linux를 지원하고 커밋 그래프, interactive rebase, worktree, 이미지 diff, 다크 테마까지 무료로 쓸 수 있다. 한국어 UI를 지원하며 OpenAI 호환 API로 커밋 메시지를 생성하는 기능도 있다. MSYS Git은 지원하지 않아 Windows에서는 Git for Windows가 필요하다.
@@ -742,11 +744,11 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - ⭐[Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/install): Windows 고급 사용자를 위한 유틸리티 모음. Color Picker, 항상 위, 마우스 찾기, PowerToys Run(Windows판 Spotlight) 같은 기능을 추가해 준다. 그 중 가장 쩌는건 **PowerRename**(이제 파일명 바꾼다고 코딩 안해도 됨 🥹) 
 - [Caffeine](https://www.zhornsoftware.co.uk/caffeine/index.html): ~~월급루팡의 필수품~~ 일정시간마다 입력을 발생시켜 절전이나 수면모드로 진입하지 않게 하는 앱. 개발사는 Zhorn Software
-- [RunCat](https://runcat-dev.github.io/RunCat365/): CPU 사용량이 높을 수록 다리가 빨라지는 고양이. 트레이에 거주함.
+- [RunCat](https://runcat-dev.github.io/RunCat365/): CPU 사용량이 높을 수록 다리가 빨라지는 고양이. 트레이에 거주함. ⚠️ PC 구리면 이것 띄워두는 것도 부담이다
 - ⭐[SoundSwitch](https://soundswitch.aaflalo.me): 오디오 장치가 둘 이상일 때 출력 선택을 단축키로 변경할 수 있음
 - ⭐[Meld](https://meldmerge.org/): GUI diff 앱. Linux(GNOME)용으로 만들어졌고 Windows 빌드도 공식 제공한다. 파일 비교 후 머지까지 할 수 있고 3-way merge도 가능. macOS는 지원하지 않는다.
 - [WinMerge](https://winmerge.org/): Windows용 오픈소스 diff/머지 앱. 파일과 폴더를 비교하고 머지할 수 있으며 3-way 비교도 지원한다. 텍스트뿐 아니라 이미지, CSV/TSV(표 형식) 비교도 가능하고, 7-Zip을 이용한 압축 파일 비교와 패치 파일 생성도 된다. 탐색기 우클릭 메뉴에 통합되며 Git 등의 외부 diff 도구로도 쓸 수 있다. Windows 네이티브 앱이라 GTK 기반인 Meld보다 빠르고 지원하는 기능이 많다.
-- ⭐[Everything](https://www.voidtools.com/ko-kr/): Windows용 파일 검색 유틸리티. 파일 100만 개 색인이 1분 정도면 끝나는 미친 성능을 자랑한다. ~~마소는대체뭐하냐~~ 설정에서 `탐색기에 우클릭 메뉴 추가` 체크하고 사용할 것. 검색 연산자도 제공하는데, 예를 들어 파일이나 디렉터리가 `A`이고 `B`라는 내용을 포함하는 파일을 찾으려면 `A content:B`라고 쓴다. 더 많은 내용은 [여기](https://www.voidtools.com/ko-kr/support/everything/search_syntax/ "Search Syntax") 참고.
+- ⭐[Everything](https://www.voidtools.com/ko-kr/): Windows용 파일 검색 유틸리티. 파일 100만 개 색인이 1분 정도면 끝나는 미친 성능을 자랑한다. ~~마소는대체뭐하냐~~ 설정에서 `탐색기에 우클릭 메뉴 추가` 체크하고 사용할 것. 검색 연산자도 제공하는데, 예를 들어 파일이나 디렉터리가 `A`이고 `B`라는 내용을 포함하는 파일을 찾으려면 `A content:B`라고 쓴다. 더 많은 내용은 [여기](https://www.voidtools.com/ko-kr/support/everything/search_syntax/ "Search Syntax") 참고. ⚠️ 설치하면 기본적으로 백그라운드에 계속 떠있는데 PC가 구리면 이것도 은근 부담되니 설정에서 끄는 게 좋음
 - [FFmpeg](https://ffmpeg.org/): CLI 방식의 동영상 변환/편집 도구. [니콜라스 유튜브 \| FFmpeg 소개 영상](https://www.youtube.com/watch?v=z2iodiQW0fg)
 - [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html): 설치된 컴퓨터의 하드웨어 스펙 조회 유틸리티. 칩셋, 캐시, 메인보드, 메모리, 그래픽카드의 모델명과 스펙이 표시됨.
 - [HWMonitor](https://www.cpuid.com/softwares/hwmonitor.html): 하드웨어 모니터링 유틸리티. 쿨링 팬 속도, 사용 전압, 온도 등을 실시간으로 보여 줌.

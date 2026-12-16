@@ -558,17 +558,30 @@ git config core.ignorecase false
 
 대소문자를 무시하지 말라고 해주면 됨.
 
-A가 대소문자를 무시한 상태로 커밋을 올렸더니 feature 대신 Feature 브랜치가 생겼다고 하자. 대소문자를 무시하지 않는 설정을 하고 있던 B는 `pull` 후에 Feature 브랜치를 발견한다.
+A가 대소문자를 무시한 상태로 커밋을 올렸더니 `feature` 대신 `Feature` 브랜치가 생겼다고 하자. 대소문자를 무시하지 않는 설정을 하고 있던 B는 `pull` 후에 `Feature` 브랜치를 발견한다.
 
-이 현상을 해소하기 위해 A는 대소문자를 무시하지 않도록 설정을 변경하고 다시 `push`한다. B는 `.git\refs\remotes\origin\Feature` 디렉터리를 `.git\refs\remotes\origin\feature`로 강제변경한 뒤 `git fetch --prune` 명령을 실행해서 Feature 브랜치가 삭제되도록 한다.
+이 현상을 해소하기 위해 A는 대소문자를 무시하지 않도록 설정을 변경하고 다시 `push`한다. B는 `.git\refs\remotes\origin\Feature` 디렉터리를 `.git\refs\remotes\origin\feature`로 강제변경한 뒤 `git fetch --prune` 명령을 실행해서 `Feature` 브랜치가 삭제되도록 한다.
 
-문제가 해결되었다면 설정을 되돌리는 것이 좋다:
+🚨 문제가 해결되었다면 설정을 되돌리는 것이 좋다:
 
 ```bash
 git config --unset core.ignorecase
 ```
 
-ℹ️ 파일명의 대소문자 변경에도 같은 문제가 발생할 수 있는데, 위와 같은 방법으로 해결할 수 있음.
+`git config core.ignorecase false` 상태로 두지 않는 이유는, Windows 파일 시스템은 대소문자를 구분하지 않는데 Git만 구분하게 되면 대소문자만 다른 이름(`Foo.md`, `foo.md`)이 인덱스에 따로 올라가 같은 파일이 중복으로 추적되기 때문이다. 
+
+#### 파일명의 대소문자만 바꾸고 싶으면 설정을 건드리지 말고 `git mv`를 쓴다
+
+```bash
+git mv Foo.md foo.md
+```
+
+위 명령이 실패하면 임시 이름을 거쳐 두 번 바꾼다.
+
+```bash
+git mv Foo.md tmp.md
+git mv tmp.md foo.md
+```
 
 ### 오토 패킹이 자주 발동하면
 
