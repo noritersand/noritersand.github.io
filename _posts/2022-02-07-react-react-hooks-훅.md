@@ -53,7 +53,7 @@ ESLint: React Hook "useCallback" is called conditionally. React Hooks must be ca
 Did you accidentally call a React Hook after an early return?(react-hooks/ rules-of-hooks)
 ```
 
-VSCODE를 쓴다면 [ESLint `dbaeumer.vscode-eslint`](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)를 설치해서 규칙 위반을 확인할 수 있다.
+vscode를 쓴다면 [ESLint `dbaeumer.vscode-eslint`](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)를 설치해서 규칙 위반을 확인할 수 있다.
 
 
 ## 훅 목록

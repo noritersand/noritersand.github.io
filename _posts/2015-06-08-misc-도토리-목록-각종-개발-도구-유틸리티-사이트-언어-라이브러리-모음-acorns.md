@@ -73,12 +73,16 @@ tags:
 
 - ⭐[Sublime Text](https://www.sublimetext.com/blog/articles/sublime-text-4): Windows 기본 노트패드를 완벽히 대체 가능한 앱. 빠르고 가볍고 멀티 캐럿을 지원한다. 무료 버전은 가끔 저장할 때 팝업이 뜬다.
 - [Notepad++](https://notepad-plus-plus.org): 좀 오래됐지만 가볍게 쓰기 좋음. 서브라임으로 열었을 때 앱이 멈춰버릴 정도로 큰 파일도 노트패드++ 에선 잘 열린다.
-- ⭐[Notepad4](https://github.com/zufuliu/notepad4): Notepad2를 현대 C++로 다시 작성한 Windows용 경량 텍스트 에디터. Scintilla 기반으로 다양한 언어의 문법 강조, 코드 접기, 자동 완성을 지원한다. 폴더를 트리로 여는 기능은 없지만, 전용 파일 탐색기인 matepath가 내장되어있다. (단축키: `ctrl + m`)
+- ⭐[Notepad4](https://github.com/zufuliu/notepad4): Notepad2를 현대 C++로 다시 작성한 Windows용 경량 텍스트 에디터. Scintilla 기반으로 다양한 언어의 문법 강조, 코드 접기, 자동 완성을 지원한다. 디렉터리를 트리로 여는 기능은 없지만, 전용 파일 탐색기인 matepath가 내장되어있다. (단축키: `ctrl + m`)
 - ⭐[Visual Studio Code](https://code.visualstudio.com)
 - 👎[Obsidian](https://obsidian.md/): 신개념 텍스트 에디터. 마크다운과 다이어그램을 기본으로 지원하고, 노트끼리 링크로 연결할 수 있다. 작성된 노트 기반으로 자동 생성되는 마인드맵 기능이 있다. 💰 작성한 파일의 클라우드 동기화 기능(Obsidian Sync)은 유료다. 커뮤니티가 활발하긴한데 잔버그가 많다.
 - [Zed](https://zed.dev/): 고성능, 경량, 실시간 협업 기능이 특징인 텍스트 에디터.
 - [IntelliJ](http://www.jetbrains.com/idea/download/index.html): Java 한정 최강. 단점은 💰 유료
 - [WebStorm](http://www.jetbrains.com/webstorm/download/index.html): JS/TS 웹 개발에 최적화된 IDE. 원래는 유료였다가 2024년 10월부터 비상업적 용도에 한해 무료로 풀림. 상업적 용도는 💰 유료
+
+### 터미널
+
+- ✨[Tern](https://stencil.so/tern): Stencil Labs의 Rust 네이티브 터미널 앱. 데몬이 세션을 유지해서 창을 닫거나 재부팅해도 각 패널이 작업 디렉터리와 스크롤백을 그대로 유지한 채 돌아온다. 데스크톱(macOS/Windows/Linux), 모바일(iPhone/iPad/Android), 브라우저에서 같은 세션을 함께 쓸 수 있고, Mermaid/LaTeX/웹 페이지를 터미널 안에 네이티브로 그린다. Git 클라이언트, SQLite 브라우저, Jupyter 노트북 같은 블록을 셸 옆에 띄울 수도 있다. 코딩 에이전트 omp와 함께 쓰도록 만들어졌다. 🗓️ 2026-12-17 기준, 비공개 베타(대기자 명단 신청)
 
 ### 온라인 코드 에디터, 스니펫
 
@@ -601,6 +605,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [Devin Desktop](https://devin.ai/): Cognition의 에이전트 기반 코드 에디터. 이쪽도 VSCode와 모양이 유사하다. 원래는 Windsurf(Codeium 개발)였는데 인수되면서 이름이 바뀌었다.
 - ⭐[Claude Code](https://claude.com/ko/product/claude-code): Anthropic의 CLI 기반 에이전트 서비스. 별도의 GUI 툴 없이 로컬 터미널 환경에서 실행된다. 💰 유료 플랜 전용
 - [Codex](https://openai.com/codex/): OpenAI의 ChatGPT 기반 AI 코딩 에이전트 서비스. IDE의 플러그인이나 CLI 형태로 사용할 수 있다.
+- ✨[omp(oh-my-pi)](https://omp.sh/): Stencil Labs의 오픈 소스 CLI 코딩 에이전트. Mario Zechner의 코딩 에이전트 Pi를 포크해 코딩 작업 중심으로 확장했고, 검색/셸/AST 처리 같은 무거운 작업은 Rust 네이티브 코어가 맡는다. LSP와 DAP를 내장해서 정의 찾기나 디버거 같은 IDE 기능을 에이전트가 직접 쓴다. 60개 이상의 모델 제공자를 지원하며 macOS/Linux/Windows에서 실행된다.
 - [Junie](https://www.jetbrains.com/junie/): JetBrains의 코딩 에이전트
 - [v0](https://v0.app/): Vercel의 프론트엔드에 특화된 UI 생성 플랫폼. 자연어로 만들고 싶은 웹 화면이나 컴포넌트를 설명하면 React, Next.js, Tailwind CSS, Shadcn UI 등을 활용하여 실제로 작동하는 웹 코드를 즉시 생성해 준다. 웹 기반이라 그런건지, 좀 느리고 프로젝트의 커밋과 파일을 잘 인식하지 못한다. 🗓️ 2026-08-29 기준, 체감상 Mini 모델은 성능이 너무 떨어지고 Pro는 겨우 Claude Sonnet 5 쓰면서 크레딧 소모가 너무 빠르다. (디자인 작업 바이브 코딩은 원래 그런건지...? 🤔)
 - [MagicPath AI](https://www.magicpath.ai/): 자연어 기반 프롬프트로 실제 작동하는 프로덕션 레벨의 프론트엔드 코드를 생성하는 AI 도구. 완성된 컴포넌트를 브라우저에서 확인하는 건 무료, 💰 코드 생성부터는 유료다. 
@@ -625,6 +630,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 
 - ✨[Orca](https://www.onorca.dev/): 여러 AI 코딩 에이전트의 CLI를 실행/관리하는 오픈 소스 ADE. 여러 에이전트를 각각 독립된 Git worktree에서 병렬로 실행하고, 작업 상태와 코드 diff 등을 한곳에서 관리할 수 있다. ⚠️ 에이전트들을 대신 오케스트레이션하거나, 사용량 소진을 감지하고 자동 전환하는 에이전트 라우터는 아니다. 그리고 Orca 자체는 GUI 툴이지만 에이전트는 CLI로 실행하기 때문에 CLI에 익숙하지 않으면 영 그렇다.
 - [Google Antigravity](https://antigravity.google/): Google의 에이전틱 개발 플랫폼. 여러 로컬 에이전트를 병렬로 관리하는 데스크톱 앱(웹 앱도 있음)을 중심으로 CLI, 에이전틱 IDE, IDE 확장 프로그램, Python SDK를 함께 제공한다. 에이전트가 백그라운드에서 서브에이전트를 띄우고 브라우저를 직접 조작하며, 예약 작업으로 반복 작업을 자동화한다. Orca와 달리 외부 코딩 에이전트를 연결해 관리하기보다는 Gemini 모델 중심의 자체 에이전트를 쓴다. 💰 무료 플랜은 매주 갱신되는 기본 할당량과 일부 Gemini 모델만 제공한다. Google AI Pro/Ultra 구독 시 할당량이 늘고 상위 Gemini 모델과 Claude 모델을 쓸 수 있으며, 조직은 Google Cloud(Gemini Enterprise)로 이용한다. (🗓️ 2026-12-09 기준)
+- [JetBrains Air](https://www.jetbrains.com/air/): JetBrains의 에이전틱 개발 환경(ADE). 여러 코딩 에이전트를 실행하고 결과를 리뷰하는 작업 공간으로, IDE 2026.3부터 기본 포함되며 웹(Air Teams)과 CLI로도 쓸 수 있다. Junie, Claude Code, Codex, Copilot 등을 골라 쓰고 나머지는 ACP로 연결한다. 세션마다 Git worktree를 따로 두어 병렬로 돌리고, IDE의 diff와 검사 도구로 변경을 리뷰한다. IDE에서는 Junie 플러그인과 AI Assistant의 자리를 이어받았다. 💰 로컬 세션은 기존 공급사 구독이나 API 키로 쓸 수 있어 JetBrains AI 구독이 필수는 아니다. JetBrains AI 크레딧을 쓰면 공개 API 요율로 차감되고, 클라우드 실행에는 JetBrains AI 구독이 필요하다. (🗓️ 2026-12-17 기준, Junie Lite 모델은 2026-12-31까지 무료)
 
 #### 에이전트 오케스트레이션
 
@@ -747,7 +753,7 @@ BaaS란 백엔드의 전반적인 기능을 제공하는 서비스를 의미함.
 - [RunCat](https://runcat-dev.github.io/RunCat365/): CPU 사용량이 높을 수록 다리가 빨라지는 고양이. 트레이에 거주함. ⚠️ PC 구리면 이것 띄워두는 것도 부담이다
 - ⭐[SoundSwitch](https://soundswitch.aaflalo.me): 오디오 장치가 둘 이상일 때 출력 선택을 단축키로 변경할 수 있음
 - ⭐[Meld](https://meldmerge.org/): GUI diff 앱. Linux(GNOME)용으로 만들어졌고 Windows 빌드도 공식 제공한다. 파일 비교 후 머지까지 할 수 있고 3-way merge도 가능. macOS는 지원하지 않는다.
-- [WinMerge](https://winmerge.org/): Windows용 오픈소스 diff/머지 앱. 파일과 폴더를 비교하고 머지할 수 있으며 3-way 비교도 지원한다. 텍스트뿐 아니라 이미지, CSV/TSV(표 형식) 비교도 가능하고, 7-Zip을 이용한 압축 파일 비교와 패치 파일 생성도 된다. 탐색기 우클릭 메뉴에 통합되며 Git 등의 외부 diff 도구로도 쓸 수 있다. Windows 네이티브 앱이라 GTK 기반인 Meld보다 빠르고 지원하는 기능이 많다.
+- [WinMerge](https://winmerge.org/): Windows용 오픈소스 diff/머지 앱. 파일과 디렉터리를 비교하고 머지할 수 있으며 3-way 비교도 지원한다. 텍스트뿐 아니라 이미지, CSV/TSV(표 형식) 비교도 가능하고, 7-Zip을 이용한 압축 파일 비교와 패치 파일 생성도 된다. 탐색기 우클릭 메뉴에 통합되며 Git 등의 외부 diff 도구로도 쓸 수 있다. Windows 네이티브 앱이라 GTK 기반인 Meld보다 빠르고 지원하는 기능이 많다.
 - ⭐[Everything](https://www.voidtools.com/ko-kr/): Windows용 파일 검색 유틸리티. 파일 100만 개 색인이 1분 정도면 끝나는 미친 성능을 자랑한다. ~~마소는대체뭐하냐~~ 설정에서 `탐색기에 우클릭 메뉴 추가` 체크하고 사용할 것. 검색 연산자도 제공하는데, 예를 들어 파일이나 디렉터리가 `A`이고 `B`라는 내용을 포함하는 파일을 찾으려면 `A content:B`라고 쓴다. 더 많은 내용은 [여기](https://www.voidtools.com/ko-kr/support/everything/search_syntax/ "Search Syntax") 참고. ⚠️ 설치하면 기본적으로 백그라운드에 계속 떠있는데 PC가 구리면 이것도 은근 부담되니 설정에서 끄는 게 좋음
 - [FFmpeg](https://ffmpeg.org/): CLI 방식의 동영상 변환/편집 도구. [니콜라스 유튜브 \| FFmpeg 소개 영상](https://www.youtube.com/watch?v=z2iodiQW0fg)
 - [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html): 설치된 컴퓨터의 하드웨어 스펙 조회 유틸리티. 칩셋, 캐시, 메인보드, 메모리, 그래픽카드의 모델명과 스펙이 표시됨.

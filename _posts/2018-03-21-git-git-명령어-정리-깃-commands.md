@@ -676,8 +676,8 @@ git config --global core.editor vim
 ```bash
 git config --global diff.tool vimdiff
 
-# VSCODE를 diff 도구로 설정
-# VSCODE 실행 경로가 path에 추가된 상태여야 함
+# vscode를 diff 도구로 설정
+# vscode 실행 경로가 path에 추가된 상태여야 함
 # 안될 수도 있다.
 git config --global diff.tool vscode
 git config --global difftool.vscode.cmd 'code --wait --diff $LOCAL $REMOTE'
@@ -688,8 +688,8 @@ git config --global difftool.vscode.cmd 'code --wait --diff $LOCAL $REMOTE'
 ```bash
 git config --global merge.tool kdiff3
 
-# VSCODE를 머지 도구로 설정
-# VSCODE 실행 경로가 path에 추가된 상태여야 함
+# vscode를 머지 도구로 설정
+# vscode 실행 경로가 path에 추가된 상태여야 함
 # 안될 수도 있음... 😒
 git config --global merge.tool vscode
 git config --global mergetool.vscode.cmd 'extMerge "$BASE" "$LOCAL" "$REMOTE" "$MERGED"'
