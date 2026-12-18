@@ -159,7 +159,7 @@ Use plan mode for changes under `src/billing/`.
   - 데이터를 바꾸는 함수/프로시저 호출, 마이그레이션 적용(`drizzle-kit push`, `drizzle-kit migrate` 등)도 포함한다.
 - 변경이 필요하면 SQL 또는 마이그레이션 파일만 작성해 사용자에게 전달한다.
 
-## Hard Rules
+## UI Implementation Constraints
 
 - 페이지별 UI 구현이나 모바일 전용 컴포넌트를 새로 만들지 않는다. 대신 기존 공용 컴포넌트를 반응형으로 확장한다.
 - iframe을 사용하지 않는다. 외부 콘텐츠가 필요하면 API 연동이나 링크로 대체한다.
